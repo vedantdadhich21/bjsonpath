@@ -18,3 +18,10 @@ bench/node_modules/
 bench/__pycache__/
 cts/__pycache__/
 __pycache__/
+
+# broad-suite artifacts
+bench/suite/
+bench/impls/lib/*.jar
+bench/impls/bin/
+bench/suite_results*.json.tmp
+bench/impls/go/gobench

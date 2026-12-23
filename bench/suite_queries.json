@@ -1,0 +1,305 @@
+[
+  {
+    "id": "medium_path_meta",
+    "dataset": "medium",
+    "category": "path",
+    "selector": "$.meta.name"
+  },
+  {
+    "id": "medium_path_book0",
+    "dataset": "medium",
+    "category": "path",
+    "selector": "$.store.book[0].title"
+  },
+  {
+    "id": "medium_path_zip",
+    "dataset": "medium",
+    "category": "path",
+    "selector": "$.users[1234].address.zip"
+  },
+  {
+    "id": "medium_path_event",
+    "dataset": "medium",
+    "category": "path",
+    "selector": "$.events[12000].payload.service"
+  },
+  {
+    "id": "medium_wild_book_titles",
+    "dataset": "medium",
+    "category": "wildcard",
+    "selector": "$.store.book[*].title"
+  },
+  {
+    "id": "medium_wild_user_names",
+    "dataset": "medium",
+    "category": "wildcard",
+    "selector": "$.users[*].name"
+  },
+  {
+    "id": "medium_slice_users",
+    "dataset": "medium",
+    "category": "slice",
+    "selector": "$.users[100:20000:7].id"
+  },
+  {
+    "id": "medium_slice_book_rev",
+    "dataset": "medium",
+    "category": "slice",
+    "selector": "$.store.book[::-25].title"
+  },
+  {
+    "id": "medium_union_books",
+    "dataset": "medium",
+    "category": "union",
+    "selector": "$.store.book[0,5,10].title"
+  },
+  {
+    "id": "medium_union_user_fields",
+    "dataset": "medium",
+    "category": "union",
+    "selector": "$.users[0]['name','email']"
+  },
+  {
+    "id": "medium_rec_author",
+    "dataset": "medium",
+    "category": "recursive",
+    "selector": "$..author"
+  },
+  {
+    "id": "medium_rec_book_titles",
+    "dataset": "medium",
+    "category": "recursive",
+    "selector": "$..book[*].title"
+  },
+  {
+    "id": "medium_filter_price",
+    "dataset": "medium",
+    "category": "filter",
+    "selector": "$.store.book[?(@.price < 10)].title"
+  },
+  {
+    "id": "medium_filter_active_email",
+    "dataset": "medium",
+    "category": "filter",
+    "selector": "$.users[?(@.active == true)].email"
+  },
+  {
+    "id": "medium_filter_age_city",
+    "dataset": "medium",
+    "category": "filter",
+    "selector": "$.users[?(@.age >= 30 && @.city == 'Berlin')].name"
+  },
+  {
+    "id": "medium_filter_latency",
+    "dataset": "medium",
+    "category": "filter",
+    "selector": "$.events[?(@.payload.latency_ms > 1200)].payload.service"
+  },
+  {
+    "id": "medium_filter_nested_order",
+    "dataset": "medium",
+    "category": "filter_nested",
+    "selector": "$.users[?(@.orders[0].total > 800)].id"
+  },
+  {
+    "id": "medium_recfilter_books",
+    "dataset": "medium",
+    "category": "recursive_filter",
+    "selector": "$..[?(@.price < 15 && @.category == 'technical')].title"
+  },
+  {
+    "id": "medium_recfilter_events",
+    "dataset": "medium",
+    "category": "recursive_filter",
+    "selector": "$..[?(@.level == 'error' && @.payload.latency_ms > 500)].payload.service"
+  },
+  {
+    "id": "medium_recfilter_users",
+    "dataset": "medium",
+    "category": "recursive_filter",
+    "selector": "$..[?(@.age > 30 && @.address.country == 'IN' && @.active == true)].name"
+  },
+  {
+    "id": "medium_filter_negation",
+    "dataset": "medium",
+    "category": "filter_negation",
+    "selector": "$.users[?!(@.active == true)].email"
+  },
+  {
+    "id": "catalog_path_meta",
+    "dataset": "catalog",
+    "category": "path",
+    "selector": "$.meta.name"
+  },
+  {
+    "id": "catalog_path_supplier",
+    "dataset": "catalog",
+    "category": "path",
+    "selector": "$.products[12345].supplier.country"
+  },
+  {
+    "id": "catalog_path_alt",
+    "dataset": "catalog",
+    "category": "path",
+    "selector": "$['meta']['currency']"
+  },
+  {
+    "id": "catalog_wild_skus",
+    "dataset": "catalog",
+    "category": "wildcard",
+    "selector": "$.products[*].sku"
+  },
+  {
+    "id": "catalog_wild_managers",
+    "dataset": "catalog",
+    "category": "wildcard",
+    "selector": "$.regions.*.manager",
+    "unordered": true
+  },
+  {
+    "id": "catalog_slice_prices",
+    "dataset": "catalog",
+    "category": "slice",
+    "selector": "$.products[100:20000:11].price"
+  },
+  {
+    "id": "catalog_slice_wh_cities",
+    "dataset": "catalog",
+    "category": "slice",
+    "selector": "$.regions['north-00'].warehouses[*].city"
+  },
+  {
+    "id": "catalog_union_products",
+    "dataset": "catalog",
+    "category": "union",
+    "selector": "$.products[0,10,20].name"
+  },
+  {
+    "id": "catalog_rec_managers",
+    "dataset": "catalog",
+    "category": "recursive",
+    "selector": "$..manager",
+    "unordered": true
+  },
+  {
+    "id": "catalog_rec_wh_cities",
+    "dataset": "catalog",
+    "category": "recursive",
+    "selector": "$..warehouses[*].city",
+    "unordered": true
+  },
+  {
+    "id": "catalog_filter_active_price",
+    "dataset": "catalog",
+    "category": "filter",
+    "selector": "$.products[?(@.active == true && @.price < 40)].name"
+  },
+  {
+    "id": "catalog_filter_dim_w",
+    "dataset": "catalog",
+    "category": "filter_nested",
+    "selector": "$.products[?(@.dimensions.w > 120)].id"
+  },
+  {
+    "id": "catalog_filter_supplier",
+    "dataset": "catalog",
+    "category": "filter_nested",
+    "selector": "$.products[?(@.supplier.country == 'DE' && @.supplier.rating > 4.5)].name"
+  },
+  {
+    "id": "catalog_recfilter_supplier",
+    "dataset": "catalog",
+    "category": "recursive_filter",
+    "selector": "$..[?(@.rating > 4.7 && @.country == 'DE')].name"
+  },
+  {
+    "id": "catalog_recfilter_stock",
+    "dataset": "catalog",
+    "category": "recursive_filter",
+    "selector": "$..[?(@.qty > 80)].warehouse"
+  },
+  {
+    "id": "catalog_filter_negation",
+    "dataset": "catalog",
+    "category": "filter_negation",
+    "selector": "$.products[?!(@.active == true)].sku"
+  },
+  {
+    "id": "numeric_path_meta",
+    "dataset": "numeric",
+    "category": "path",
+    "selector": "$.meta.name"
+  },
+  {
+    "id": "numeric_path_series",
+    "dataset": "numeric",
+    "category": "path",
+    "selector": "$.series[0][59999]"
+  },
+  {
+    "id": "numeric_path_matrix_neg",
+    "dataset": "numeric",
+    "category": "path",
+    "selector": "$.matrix[1199][-1]"
+  },
+  {
+    "id": "numeric_wild_points_x",
+    "dataset": "numeric",
+    "category": "wildcard",
+    "selector": "$.points[*].x"
+  },
+  {
+    "id": "numeric_wild_series_500",
+    "dataset": "numeric",
+    "category": "wildcard",
+    "selector": "$.series[*][500]"
+  },
+  {
+    "id": "numeric_slice_series",
+    "dataset": "numeric",
+    "category": "slice",
+    "selector": "$.series[2][1000:30000:7]"
+  },
+  {
+    "id": "numeric_slice_points_y",
+    "dataset": "numeric",
+    "category": "slice",
+    "selector": "$.points[1000:60000:17].y"
+  },
+  {
+    "id": "numeric_union_points",
+    "dataset": "numeric",
+    "category": "union",
+    "selector": "$.points[0,1,2].label"
+  },
+  {
+    "id": "numeric_filter_xy",
+    "dataset": "numeric",
+    "category": "filter",
+    "selector": "$.points[?(@.x > 800 && @.y < 200)].label"
+  },
+  {
+    "id": "numeric_filter_z",
+    "dataset": "numeric",
+    "category": "filter",
+    "selector": "$.points[?(@.z >= 95)].x"
+  },
+  {
+    "id": "numeric_filter_or",
+    "dataset": "numeric",
+    "category": "filter",
+    "selector": "$.points[?(@.label == 'hot' || @.label == 'cold')].z"
+  },
+  {
+    "id": "numeric_rec_labels",
+    "dataset": "numeric",
+    "category": "recursive",
+    "selector": "$..label"
+  },
+  {
+    "id": "numeric_recfilter_points",
+    "dataset": "numeric",
+    "category": "recursive_filter",
+    "selector": "$..[?(@.z > 98 && @.x > 700)].label"
+  }
+]

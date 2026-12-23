@@ -1,0 +1,4105 @@
+{
+ "medium_path_meta": {
+  "id": "medium_path_meta",
+  "dataset": "medium",
+  "selector": "$.meta.name",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.03543070899831946,
+    "runs_s": [
+     0.032600208000076236,
+     0.04242316599993501,
+     0.03543070899831946
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.1706416460001492,
+    "runs_s": [
+     0.17530316700140247,
+     0.16598012499889592
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.36281564599994454,
+    "runs_s": [
+     0.33977916699950583,
+     0.38585212500038324
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.11024900000120397,
+    "runs_s": [
+     0.11332329200013191,
+     0.10717470800227602
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.1398219374987093,
+    "runs_s": [
+     0.16233470799852512,
+     0.11730916699889349
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.23960145850105619,
+    "runs_s": [
+     0.24449612500029616,
+     0.2347067920018162
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.0932011254990357,
+    "runs_s": [
+     0.09415095899748849,
+     0.09225129200058291
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.22983845849921636,
+    "runs_s": [
+     0.23170454199862434,
+     0.22797237499980838
+    ]
+   }
+  }
+ },
+ "medium_path_book0": {
+  "id": "medium_path_book0",
+  "dataset": "medium",
+  "selector": "$.store.book[0].title",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.028496290997281903,
+    "runs_s": [
+     0.02939320799850975,
+     0.02846045800106367,
+     0.028496290997281903
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.1667005834988231,
+    "runs_s": [
+     0.16977987499922165,
+     0.16362129199842457
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.33673206250023213,
+    "runs_s": [
+     0.3406522080003924,
+     0.33281191700007184
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.09972345850110287,
+    "runs_s": [
+     0.10017429200161132,
+     0.09927262500059442
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.11187260399856314,
+    "runs_s": [
+     0.11276491699754843,
+     0.11098029099957785
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.2316636040013691,
+    "runs_s": [
+     0.23163437500261352,
+     0.23169283300012466
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.09189027049978904,
+    "runs_s": [
+     0.0917810829996597,
+     0.09199945799991838
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.22388895800031605,
+    "runs_s": [
+     0.22494233299948974,
+     0.22283558300114237
+    ]
+   }
+  }
+ },
+ "medium_path_zip": {
+  "id": "medium_path_zip",
+  "dataset": "medium",
+  "selector": "$.users[1234].address.zip",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.030350124998221872,
+    "runs_s": [
+     0.03017162499963888,
+     0.030621666999650188,
+     0.030350124998221872
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.2232356250005978,
+    "runs_s": [
+     0.23686874999839347,
+     0.20960250000280212
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.411695624999993,
+    "runs_s": [
+     0.40821883299940964,
+     0.4151724170005764
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10956662500029779,
+    "runs_s": [
+     0.10970508299942594,
+     0.10942816700116964
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.1203589374999865,
+    "runs_s": [
+     0.12027012500038836,
+     0.12044774999958463
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.27084643749913084,
+    "runs_s": [
+     0.26841787499870406,
+     0.2732749999995576
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.1449448540006415,
+    "runs_s": [
+     0.11297958300201572,
+     0.17691012499926728
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.27396362500076066,
+    "runs_s": [
+     0.2738224580025417,
+     0.27410479199897964
+    ]
+   }
+  }
+ },
+ "medium_path_event": {
+  "id": "medium_path_event",
+  "dataset": "medium",
+  "selector": "$.events[12000].payload.service",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.035662457998114405,
+    "runs_s": [
+     0.040828749999491265,
+     0.035662457998114405,
+     0.031276583002181724
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.18282420849936898,
+    "runs_s": [
+     0.19261591699978453,
+     0.17303249999895343
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.3534400415010168,
+    "runs_s": [
+     0.36356816600164166,
+     0.343311917000392
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10021112499998708,
+    "runs_s": [
+     0.1006494590001239,
+     0.09977279099985026
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.11119452100138005,
+    "runs_s": [
+     0.11144550000244635,
+     0.11094354200031376
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.2209497289986757,
+    "runs_s": [
+     0.19656716699682875,
+     0.24533229100052267
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.09351437499935855,
+    "runs_s": [
+     0.09391641700131004,
+     0.09311233299740707
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.22483087550244818,
+    "runs_s": [
+     0.22474683400287176,
+     0.2249149170020246
+    ]
+   }
+  }
+ },
+ "medium_wild_book_titles": {
+  "id": "medium_wild_book_titles",
+  "dataset": "medium",
+  "selector": "$.store.book[*].title",
+  "category": "wildcard",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.028604915998585057,
+    "runs_s": [
+     0.028286541000852594,
+     0.028604915998585057,
+     0.02874241700192215
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.22295454149934812,
+    "runs_s": [
+     0.22653366699887556,
+     0.2193754159998207
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.3359960210000281,
+    "runs_s": [
+     0.33706900000106543,
+     0.3349230419989908
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.10290118700140738,
+    "runs_s": [
+     0.10389108300296357,
+     0.10191129099985119
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.11753108350058028,
+    "runs_s": [
+     0.11742016700009117,
+     0.11764200000106939
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.21986870800174074,
+    "runs_s": [
+     0.22227870800270466,
+     0.21745870800077682
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.09524266650078062,
+    "runs_s": [
+     0.0936689580012171,
+     0.09681637500034412
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.224872458498794,
+    "runs_s": [
+     0.2264207499974873,
+     0.22332416700010072
+    ]
+   }
+  }
+ },
+ "medium_wild_user_names": {
+  "id": "medium_wild_user_names",
+  "dataset": "medium",
+  "selector": "$.users[*].name",
+  "category": "wildcard",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 30000,
+    "median_s": 0.034658000000490574,
+    "runs_s": [
+     0.03581862500141142,
+     0.034658000000490574,
+     0.034401499997329665
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 30000,
+    "median_s": 0.2791572295009246,
+    "runs_s": [
+     0.2780245419999119,
+     0.2802899170019373
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 30000,
+    "median_s": 0.46405077100098424,
+    "runs_s": [
+     0.472443167000165,
+     0.4556583750018035
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 30000,
+    "median_s": 0.11552460399980191,
+    "runs_s": [
+     0.11674970799867879,
+     0.11429950000092504
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 30000,
+    "median_s": 0.6153726249995088,
+    "runs_s": [
+     0.6094127500000468,
+     0.6213324999989709
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 30000,
+    "median_s": 0.2557744375008042,
+    "runs_s": [
+     0.256979958001466,
+     0.2545689170001424
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 30000,
+    "median_s": 0.10052458300015132,
+    "runs_s": [
+     0.1023388329995214,
+     0.09871033300078125
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 30000,
+    "median_s": 0.2312270835009258,
+    "runs_s": [
+     0.23143116700157407,
+     0.23102300000027753
+    ]
+   }
+  }
+ },
+ "medium_slice_users": {
+  "id": "medium_slice_users",
+  "dataset": "medium",
+  "selector": "$.users[100:20000:7].id",
+  "category": "slice",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 2843,
+    "median_s": 0.028959250001207693,
+    "runs_s": [
+     0.028959250001207693,
+     0.02897674999985611,
+     0.028929624997545034
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 2843,
+    "median_s": 0.22621341699959885,
+    "runs_s": [
+     0.22499674999926356,
+     0.22743008399993414
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 2843,
+    "median_s": 0.3493737709995912,
+    "runs_s": [
+     0.3471082500000193,
+     0.3516392919991631
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 2843,
+    "median_s": 0.1059777499995107,
+    "runs_s": [
+     0.10622887499994249,
+     0.10572662499907892
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 2843,
+    "median_s": 0.12067154150099668,
+    "runs_s": [
+     0.12044395799966878,
+     0.12089912500232458
+    ]
+   },
+   "java_jayway": {
+    "ok": false,
+    "value_count": 19900,
+    "median_s": 0.23157583350075583,
+    "runs_s": [
+     0.22935891700035427,
+     0.2337927500011574
+    ],
+    "mismatch_sample": {
+     "blood": [
+      100,
+      107,
+      114
+     ],
+     "engine": [
+      100,
+      101,
+      102
+     ]
+    }
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 2843,
+    "median_s": 0.09309135399962543,
+    "runs_s": [
+     0.09437620799872093,
+     0.09180650000052992
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 2843,
+    "median_s": 0.22744464550123666,
+    "runs_s": [
+     0.22641370800192817,
+     0.22847558300054516
+    ]
+   }
+  }
+ },
+ "medium_slice_book_rev": {
+  "id": "medium_slice_book_rev",
+  "dataset": "medium",
+  "selector": "$.store.book[::-25].title",
+  "category": "slice",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.028285624997806735,
+    "runs_s": [
+     0.028204957998241298,
+     0.028285624997806735,
+     0.02860441599841579
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.16219864599952416,
+    "runs_s": [
+     0.1617359999982,
+     0.16266129200084833
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.33976254100161896,
+    "runs_s": [
+     0.3409057910030242,
+     0.3386192910002137
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.10246989600091183,
+    "runs_s": [
+     0.102977833001205,
+     0.10196195900061866
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.11121906249900348,
+    "runs_s": [
+     0.11275774999739951,
+     0.10968037500060746
+    ]
+   },
+   "java_jayway": {
+    "error": "SLF4J(W): No SLF4J providers were found.\nSLF4J(W): Defaulting to no-operation (NOP) logger implementation\nSLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.\nerror: com.jayway.jsonpath.InvalidPathException: Failed to parse",
+    "rc": 2
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.09159845850081183,
+    "runs_s": [
+     0.09228133400029037,
+     0.09091558300133329
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.22481293750024633,
+    "runs_s": [
+     0.22534237500076415,
+     0.22428349999972852
+    ]
+   }
+  }
+ },
+ "medium_union_books": {
+  "id": "medium_union_books",
+  "dataset": "medium",
+  "selector": "$.store.book[0,5,10].title",
+  "category": "union",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.028258791000553174,
+    "runs_s": [
+     0.028292999999393942,
+     0.028258791000553174,
+     0.028216416998475324
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.16298356300103478,
+    "runs_s": [
+     0.1631861670030048,
+     0.16278095899906475
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.34296810399791866,
+    "runs_s": [
+     0.34098899999662535,
+     0.34494720799921197
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.1015140834988415,
+    "runs_s": [
+     0.10346199999912642,
+     0.09956616699855658
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.1109837920012069,
+    "runs_s": [
+     0.11068079200049397,
+     0.11128679200191982
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.197335374999966,
+    "runs_s": [
+     0.1990445000010368,
+     0.19562624999889522
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.09151602099882439,
+    "runs_s": [
+     0.09158091700010118,
+     0.0914511249975476
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.22333547900052508,
+    "runs_s": [
+     0.22349866700096754,
+     0.22317229100008262
+    ]
+   }
+  }
+ },
+ "medium_union_user_fields": {
+  "id": "medium_union_user_fields",
+  "dataset": "medium",
+  "selector": "$.users[0]['name','email']",
+  "category": "union",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 2,
+    "median_s": 0.028100999999878695,
+    "runs_s": [
+     0.028026625001075445,
+     0.028465791001508478,
+     0.028100999999878695
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 2,
+    "median_s": 0.1622035215004871,
+    "runs_s": [
+     0.16387658399980864,
+     0.16053045900116558
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 2,
+    "median_s": 0.32785064600102487,
+    "runs_s": [
+     0.3274052920023678,
+     0.32829599999968195
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 2,
+    "median_s": 0.10234143799971207,
+    "runs_s": [
+     0.10305779199916287,
+     0.10162508400026127
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 2,
+    "median_s": 0.11390572950222122,
+    "runs_s": [
+     0.11294558400186361,
+     0.11486587500257883
+    ]
+   },
+   "java_jayway": {
+    "ok": false,
+    "value_count": 1,
+    "median_s": 0.20536356249795062,
+    "runs_s": [
+     0.2057100839992927,
+     0.20501704099660856
+    ],
+    "mismatch_sample": {
+     "blood": [
+      "User 0000000",
+      "user0@example.com"
+     ],
+     "engine": [
+      {
+       "name": "User 0000000",
+       "email": "user0@example.com"
+      }
+     ]
+    }
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 2,
+    "median_s": 0.09247206299914978,
+    "runs_s": [
+     0.0926809169977787,
+     0.09226320900052087
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 2,
+    "median_s": 0.226252916500016,
+    "runs_s": [
+     0.22662495799886528,
+     0.22588087500116671
+    ]
+   }
+  }
+ },
+ "medium_rec_author": {
+  "id": "medium_rec_author",
+  "dataset": "medium",
+  "selector": "$..author",
+  "category": "recursive",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.03182483300042804,
+    "runs_s": [
+     0.03182483300042804,
+     0.0320743330012192,
+     0.03170666699952562
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 1.3800560210002004,
+    "runs_s": [
+     1.3866314580009202,
+     1.3734805839994806
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 2.335870104001515,
+    "runs_s": [
+     2.331657458002155,
+     2.3400827500008745
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.1629265210012818,
+    "runs_s": [
+     0.16434166700128117,
+     0.16151137500128243
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.2643201249993581,
+    "runs_s": [
+     0.2656454579991987,
+     0.2629947919995175
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.2883952079992014,
+    "runs_s": [
+     0.2847753329988336,
+     0.29201508299956913
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.12793141699876287,
+    "runs_s": [
+     0.1293945840006927,
+     0.12646824999683304
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.27083595800104376,
+    "runs_s": [
+     0.2707115410012193,
+     0.2709603750008682
+    ]
+   }
+  }
+ },
+ "medium_rec_book_titles": {
+  "id": "medium_rec_book_titles",
+  "dataset": "medium",
+  "selector": "$..book[*].title",
+  "category": "recursive",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.03195024999877205,
+    "runs_s": [
+     0.03195024999877205,
+     0.03210158399815555,
+     0.03177654200044344
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 1.3883280205009214,
+    "runs_s": [
+     1.3808296659990447,
+     1.3958263750027982
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 2.287953020999339,
+    "runs_s": [
+     2.287423249999847,
+     2.288482791998831
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.1671327085005032,
+    "runs_s": [
+     0.16483700000026147,
+     0.16942841700074496
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.269295771000543,
+    "runs_s": [
+     0.2706891669986362,
+     0.26790237500244984
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.3024413544990239,
+    "runs_s": [
+     0.30052054199768463,
+     0.3043621670003631
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.1283368540025549,
+    "runs_s": [
+     0.12917462500263355,
+     0.12749908300247625
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3000,
+    "median_s": 0.2741692294985114,
+    "runs_s": [
+     0.2742281669998192,
+     0.2741102919972036
+    ]
+   }
+  }
+ },
+ "medium_filter_price": {
+  "id": "medium_filter_price",
+  "dataset": "medium",
+  "selector": "$.store.book[?(@.price < 10)].title",
+  "category": "filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 391,
+    "median_s": 0.02832979099912336,
+    "runs_s": [
+     0.028255375000298955,
+     0.02832979099912336,
+     0.028437375000066822
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 391,
+    "median_s": 0.1690082289987913,
+    "runs_s": [
+     0.16881566699885298,
+     0.16920079099872964
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 391,
+    "median_s": 0.3428888545004156,
+    "runs_s": [
+     0.3432784590004303,
+     0.34249925000040093
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 391,
+    "median_s": 0.1047036455001944,
+    "runs_s": [
+     0.10492662500109873,
+     0.10448066599929007
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 391,
+    "median_s": 0.11324987499938288,
+    "runs_s": [
+     0.11380233299860265,
+     0.11269741700016311
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 391,
+    "median_s": 0.2325261669993779,
+    "runs_s": [
+     0.23125595899909968,
+     0.2337963749996561
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 391,
+    "median_s": 0.09285197899953346,
+    "runs_s": [
+     0.09402804099954665,
+     0.09167591699952027
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 391,
+    "median_s": 0.2237801249993936,
+    "runs_s": [
+     0.22400487499908195,
+     0.22355537499970524
+    ]
+   }
+  }
+ },
+ "medium_filter_active_email": {
+  "id": "medium_filter_active_email",
+  "dataset": "medium",
+  "selector": "$.users[?(@.active == true)].email",
+  "category": "filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 24000,
+    "median_s": 0.03591612499803887,
+    "runs_s": [
+     0.03605387499919743,
+     0.03591612499803887,
+     0.035797666998405475
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 24000,
+    "median_s": 0.3126928539986693,
+    "runs_s": [
+     0.3124136249971343,
+     0.3129720830002043
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 24000,
+    "median_s": 0.6341924375010421,
+    "runs_s": [
+     0.6349900000022899,
+     0.6333948749997944
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 24000,
+    "median_s": 0.12904318749860977,
+    "runs_s": [
+     0.12907812499906868,
+     0.12900824999815086
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 24000,
+    "median_s": 0.42161966700223275,
+    "runs_s": [
+     0.4244980840012431,
+     0.4187412500032224
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 24000,
+    "median_s": 0.27496158350004407,
+    "runs_s": [
+     0.27447883400236606,
+     0.2754443329977221
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 24000,
+    "median_s": 0.10664352050116577,
+    "runs_s": [
+     0.10887545800142107,
+     0.10441158300091047
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 24000,
+    "median_s": 0.23625037500096369,
+    "runs_s": [
+     0.2367727080018085,
+     0.23572804200011888
+    ]
+   }
+  }
+ },
+ "medium_filter_age_city": {
+  "id": "medium_filter_age_city",
+  "dataset": "medium",
+  "selector": "$.users[?(@.age >= 30 && @.city == 'Berlin')].name",
+  "category": "filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 2319,
+    "median_s": 0.032296000001224456,
+    "runs_s": [
+     0.032296000001224456,
+     0.03237537499808241,
+     0.03214558300169301
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 2319,
+    "median_s": 0.3183869999993476,
+    "runs_s": [
+     0.31851020799877006,
+     0.31826379199992516
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 2319,
+    "median_s": 0.6608238540011371,
+    "runs_s": [
+     0.6601936250008293,
+     0.6614540830014448
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 2319,
+    "median_s": 0.12192254150068038,
+    "runs_s": [
+     0.12227112500113435,
+     0.12157395800022641
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 2319,
+    "median_s": 0.12746447949939466,
+    "runs_s": [
+     0.12668029199994635,
+     0.12824866699884296
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 2319,
+    "median_s": 0.2702541665003082,
+    "runs_s": [
+     0.2677588750011637,
+     0.2727494579994527
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 2319,
+    "median_s": 0.09869783350040962,
+    "runs_s": [
+     0.09929508400091436,
+     0.09810058299990487
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 2319,
+    "median_s": 0.22980843700133846,
+    "runs_s": [
+     0.22978454099938972,
+     0.2298323330032872
+    ]
+   }
+  }
+ },
+ "medium_filter_latency": {
+  "id": "medium_filter_latency",
+  "dataset": "medium",
+  "selector": "$.events[?(@.payload.latency_ms > 1200)].payload.service",
+  "category": "filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 4794,
+    "median_s": 0.030871917002514238,
+    "runs_s": [
+     0.030976875001215376,
+     0.030871917002514238,
+     0.030758625001908513
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 4794,
+    "median_s": 0.2948607295020338,
+    "runs_s": [
+     0.2948739170024055,
+     0.2948475420016621
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 4794,
+    "median_s": 0.5200335205026931,
+    "runs_s": [
+     0.5203257500033942,
+     0.5197412910019921
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 4794,
+    "median_s": 0.11784516650004662,
+    "runs_s": [
+     0.1171848330013745,
+     0.11850549999871873
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 4794,
+    "median_s": 0.1439600204994349,
+    "runs_s": [
+     0.1437530830007745,
+     0.1441669579980953
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 4794,
+    "median_s": 0.25712516650128237,
+    "runs_s": [
+     0.2560812910014647,
+     0.2581690420011
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 4794,
+    "median_s": 0.10448362450006243,
+    "runs_s": [
+     0.10508716599724721,
+     0.10388008300287765
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 4794,
+    "median_s": 0.2246266045003722,
+    "runs_s": [
+     0.2254397920005431,
+     0.2238134170002013
+    ]
+   }
+  }
+ },
+ "medium_filter_nested_order": {
+  "id": "medium_filter_nested_order",
+  "dataset": "medium",
+  "selector": "$.users[?(@.orders[0].total > 800)].id",
+  "category": "filter_nested",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3370,
+    "median_s": 0.031948915999237215,
+    "runs_s": [
+     0.031877708999672905,
+     0.031948915999237215,
+     0.03221912499793689
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3370,
+    "median_s": 0.3398131869998906,
+    "runs_s": [
+     0.3394418329990003,
+     0.3401845410007809
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3370,
+    "median_s": 0.6725489999989804,
+    "runs_s": [
+     0.6777369999981602,
+     0.6673609999998007
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3370,
+    "median_s": 0.1214851250006177,
+    "runs_s": [
+     0.12205741700017825,
+     0.12091283300105715
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3370,
+    "median_s": 0.12937933350076491,
+    "runs_s": [
+     0.1290892500001064,
+     0.12966941700142343
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 3370,
+    "median_s": 0.2712188955010788,
+    "runs_s": [
+     0.27097029099968495,
+     0.27146750000247266
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3370,
+    "median_s": 0.10898825000003853,
+    "runs_s": [
+     0.10964249999960884,
+     0.10833400000046822
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3370,
+    "median_s": 0.22993329199925938,
+    "runs_s": [
+     0.2303840839995246,
+     0.22948249999899417
+    ]
+   }
+  }
+ },
+ "medium_recfilter_books": {
+  "id": "medium_recfilter_books",
+  "dataset": "medium",
+  "selector": "$..[?(@.price < 15 && @.category == 'technical')].title",
+  "category": "recursive_filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 98,
+    "median_s": 0.03997966700262623,
+    "runs_s": [
+     0.040073125001072185,
+     0.039690208999672905,
+     0.03997966700262623
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 98,
+    "median_s": 2.8633973130017694,
+    "runs_s": [
+     2.8509115840024606,
+     2.875883042001078
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 98,
+    "median_s": 5.320593979498881,
+    "runs_s": [
+     5.372311041999637,
+     5.268876916998124
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 98,
+    "median_s": 0.7736100000001898,
+    "runs_s": [
+     0.7750591250005527,
+     0.7721608749998268
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 98,
+    "median_s": 0.47272404199975426,
+    "runs_s": [
+     0.47509200000058627,
+     0.47035608399892226
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 98,
+    "median_s": 0.4561999580000702,
+    "runs_s": [
+     0.45048991599833244,
+     0.46191000000180793
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 98,
+    "median_s": 0.5970476665006572,
+    "runs_s": [
+     0.5996735830012767,
+     0.5944217500000377
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 98,
+    "median_s": 0.3173839789978956,
+    "runs_s": [
+     0.3168019999975513,
+     0.3179659579982399
+    ]
+   }
+  }
+ },
+ "medium_recfilter_events": {
+  "id": "medium_recfilter_events",
+  "dataset": "medium",
+  "selector": "$..[?(@.level == 'error' && @.payload.latency_ms > 500)].payload.service",
+  "category": "recursive_filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 4037,
+    "median_s": 0.04187170899967896,
+    "runs_s": [
+     0.041690875001222594,
+     0.04187170899967896,
+     0.043894749996979954
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 4037,
+    "median_s": 3.230037374998574,
+    "runs_s": [
+     3.1933137079977314,
+     3.266761041999416
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 4037,
+    "median_s": 5.7480734165001195,
+    "runs_s": [
+     5.7743634170001314,
+     5.7217834160001075
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 4037,
+    "median_s": 0.8639726665005583,
+    "runs_s": [
+     0.9224535000030301,
+     0.8054918329980865
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 4037,
+    "median_s": 0.5162120210006833,
+    "runs_s": [
+     0.523561250000057,
+     0.5088627920013096
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 4037,
+    "median_s": 0.5999508959994273,
+    "runs_s": [
+     0.6440858749992913,
+     0.5558159169995633
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 4037,
+    "median_s": 0.6486168750016077,
+    "runs_s": [
+     0.6332685830020637,
+     0.6639651670011517
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 4037,
+    "median_s": 0.3418323545010935,
+    "runs_s": [
+     0.3447878340011812,
+     0.33887687500100583
+    ]
+   }
+  }
+ },
+ "medium_recfilter_users": {
+  "id": "medium_recfilter_users",
+  "dataset": "medium",
+  "selector": "$..[?(@.age > 30 && @.address.country == 'IN' && @.active == true)].name",
+  "category": "recursive_filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 2043,
+    "median_s": 0.04316475000086939,
+    "runs_s": [
+     0.04489345799811417,
+     0.04262649999873247,
+     0.04316475000086939
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 2043,
+    "median_s": 3.6062055210022663,
+    "runs_s": [
+     3.3884480420019827,
+     3.82396300000255
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 2043,
+    "median_s": 7.1967218545014475,
+    "runs_s": [
+     7.1793871670015506,
+     7.2140565420013445
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 2043,
+    "median_s": 0.981109729002128,
+    "runs_s": [
+     1.0406345830015198,
+     0.9215848750027362
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 2043,
+    "median_s": 0.5695542499997828,
+    "runs_s": [
+     0.5707995000011579,
+     0.5683089999984077
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 2043,
+    "median_s": 0.5847489379993931,
+    "runs_s": [
+     0.6279850419996365,
+     0.5415128339991497
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 2043,
+    "median_s": 1.3069403335011884,
+    "runs_s": [
+     0.8968892920020153,
+     1.7169913750003616
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 2043,
+    "median_s": 0.38397477050057205,
+    "runs_s": [
+     0.43887050000193994,
+     0.32907904099920415
+    ]
+   }
+  }
+ },
+ "medium_filter_negation": {
+  "id": "medium_filter_negation",
+  "dataset": "medium",
+  "selector": "$.users[?!(@.active == true)].email",
+  "category": "filter_negation",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 6000,
+    "median_s": 0.03393175000019255,
+    "runs_s": [
+     0.033875082997838035,
+     0.034027916997729335,
+     0.03393175000019255
+    ]
+   },
+   "python_ng": {
+    "error": "error: JsonPathParserError: Parse error at 1:20 near token == (FILTER_OP)",
+    "rc": 2
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 6000,
+    "median_s": 0.5063910415010469,
+    "runs_s": [
+     0.5026902079989668,
+     0.5100918750031269
+    ]
+   },
+   "node_plus": {
+    "ok": false,
+    "value_count": 0,
+    "median_s": 0.10267002099863021,
+    "runs_s": [
+     0.10340833399823168,
+     0.10193170799902873
+    ],
+    "mismatch_sample": {
+     "blood": [
+      "user0@example.com",
+      "user5@example.com",
+      "user10@example.com"
+     ],
+     "engine": []
+    }
+   },
+   "node_jsonpath": {
+    "error": "error: Error: Lexical error on line 1. Unrecognized text.\n$.users[?!(@.active == true)\n--------^",
+    "rc": 2
+   },
+   "java_jayway": {
+    "error": "SLF4J(W): No SLF4J providers were found.\nSLF4J(W): Defaulting to no-operation (NOP) logger implementation\nSLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.\nerror: com.jayway.jsonpath.InvalidPathException: Could not parse",
+    "rc": 2
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 6000,
+    "median_s": 0.0998511249999865,
+    "runs_s": [
+     0.09989599999971688,
+     0.09980625000025611
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 6000,
+    "median_s": 0.23090237449832784,
+    "runs_s": [
+     0.23123129099985817,
+     0.23057345799679752
+    ]
+   }
+  }
+ },
+ "catalog_path_meta": {
+  "id": "catalog_path_meta",
+  "dataset": "catalog",
+  "selector": "$.meta.name",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.029089833002217347,
+    "runs_s": [
+     0.02908587500132853,
+     0.029263459000503644,
+     0.029089833002217347
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.17296814600013022,
+    "runs_s": [
+     0.17378800000005867,
+     0.17214829200020176
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.30164533350216516,
+    "runs_s": [
+     0.3021048750015325,
+     0.3011857920027978
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.1018817290005245,
+    "runs_s": [
+     0.10223212500204681,
+     0.10153133299900219
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10862100050144363,
+    "runs_s": [
+     0.10789045900310157,
+     0.1093515419997857
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.20528045850005583,
+    "runs_s": [
+     0.20572291699863854,
+     0.20483800000147312
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10166339600073115,
+    "runs_s": [
+     0.10240766700007953,
+     0.10091912500138278
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.24770720900232845,
+    "runs_s": [
+     0.24643895900226198,
+     0.24897545900239493
+    ]
+   }
+  }
+ },
+ "catalog_path_supplier": {
+  "id": "catalog_path_supplier",
+  "dataset": "catalog",
+  "selector": "$.products[12345].supplier.country",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.02900308300013421,
+    "runs_s": [
+     0.029084792000503512,
+     0.02900308300013421,
+     0.028949708997970447
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.17078962499908812,
+    "runs_s": [
+     0.17134345799786388,
+     0.17023579200031236
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.30209608350014605,
+    "runs_s": [
+     0.2964895000004617,
+     0.3077026669998304
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10068464550022327,
+    "runs_s": [
+     0.10182479099967168,
+     0.09954450000077486
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.11020002100121928,
+    "runs_s": [
+     0.11132325000289711,
+     0.10907679199954146
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.20825531250193308,
+    "runs_s": [
+     0.2084507500003383,
+     0.20805987500352785
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10176818700165313,
+    "runs_s": [
+     0.10228395800004364,
+     0.10125241600326262
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.24955489549938648,
+    "runs_s": [
+     0.24827212499803863,
+     0.2508376660007343
+    ]
+   }
+  }
+ },
+ "catalog_path_alt": {
+  "id": "catalog_path_alt",
+  "dataset": "catalog",
+  "selector": "$['meta']['currency']",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.028716916000121273,
+    "runs_s": [
+     0.028716916000121273,
+     0.028672750002442626,
+     0.02881787499791244
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.16905675000089104,
+    "runs_s": [
+     0.16928804200142622,
+     0.16882545800035587
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.29567191699970863,
+    "runs_s": [
+     0.2967374590007239,
+     0.29460637499869335
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10082997950121353,
+    "runs_s": [
+     0.10056920900024124,
+     0.10109075000218581
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10765666650149797,
+    "runs_s": [
+     0.10846350000065286,
+     0.10684983300234308
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.20663425000020652,
+    "runs_s": [
+     0.20666991699908976,
+     0.20659858300132328
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10133052099990891,
+    "runs_s": [
+     0.10068037499877391,
+     0.10198066700104391
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.24534562550070405,
+    "runs_s": [
+     0.24695545899885474,
+     0.24373579200255335
+    ]
+   }
+  }
+ },
+ "catalog_wild_skus": {
+  "id": "catalog_wild_skus",
+  "dataset": "catalog",
+  "selector": "$.products[*].sku",
+  "category": "wildcard",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 38000,
+    "median_s": 0.03504445799990208,
+    "runs_s": [
+     0.03550562500095111,
+     0.03504445799990208,
+     0.03498570800002199
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 38000,
+    "median_s": 0.34123641699989093,
+    "runs_s": [
+     0.2939577500001178,
+     0.38851508399966406
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 38000,
+    "median_s": 0.4495087289997173,
+    "runs_s": [
+     0.4501579159987159,
+     0.44885954200071865
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 38000,
+    "median_s": 0.16827310400003626,
+    "runs_s": [
+     0.18768654199811863,
+     0.14885966600195388
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 38000,
+    "median_s": 1.076166770501004,
+    "runs_s": [
+     1.12768487500216,
+     1.0246486659998482
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 38000,
+    "median_s": 0.2990954584984138,
+    "runs_s": [
+     0.31088304199874983,
+     0.28730787499807775
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 38000,
+    "median_s": 0.10876306249883783,
+    "runs_s": [
+     0.10854770799778635,
+     0.1089784169998893
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 38000,
+    "median_s": 0.27842120850073115,
+    "runs_s": [
+     0.26663320800071233,
+     0.29020920900075
+    ]
+   }
+  }
+ },
+ "catalog_wild_managers": {
+  "id": "catalog_wild_managers",
+  "dataset": "catalog",
+  "selector": "$.regions.*.manager",
+  "category": "wildcard",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.02927424999870709,
+    "runs_s": [
+     0.029353832997003337,
+     0.02927424999870709,
+     0.02902041700144764
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.17056747899914626,
+    "runs_s": [
+     0.17090158299834002,
+     0.1702333749999525
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.30512152099981904,
+    "runs_s": [
+     0.30786654199982877,
+     0.3023764999998093
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.10132779149898852,
+    "runs_s": [
+     0.10353216599833104,
+     0.099123416999646
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.10751366650038108,
+    "runs_s": [
+     0.10826662500039674,
+     0.10676070800036541
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.23814868799854594,
+    "runs_s": [
+     0.2364079170001787,
+     0.23988945899691316
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.10198064599899226,
+    "runs_s": [
+     0.10158541700002388,
+     0.10237587499796064
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.2465760835002584,
+    "runs_s": [
+     0.24577341699841782,
+     0.24737875000209897
+    ]
+   }
+  }
+ },
+ "catalog_slice_prices": {
+  "id": "catalog_slice_prices",
+  "dataset": "catalog",
+  "selector": "$.products[100:20000:11].price",
+  "category": "slice",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1810,
+    "median_s": 0.029625999999552732,
+    "runs_s": [
+     0.029927999999927124,
+     0.029625999999552732,
+     0.029170333000365645
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1810,
+    "median_s": 0.2206103955013532,
+    "runs_s": [
+     0.22144937499979278,
+     0.2197714160029136
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1810,
+    "median_s": 0.31256287499854807,
+    "runs_s": [
+     0.31359299999894574,
+     0.3115327499981504
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1810,
+    "median_s": 0.10670012449918431,
+    "runs_s": [
+     0.10748245799914002,
+     0.1059177909992286
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1810,
+    "median_s": 0.11844966699936776,
+    "runs_s": [
+     0.11800674999904004,
+     0.11889258399969549
+    ]
+   },
+   "java_jayway": {
+    "ok": false,
+    "value_count": 19900,
+    "median_s": 0.27823452099983115,
+    "runs_s": [
+     0.2750810420002381,
+     0.2813879999994242
+    ],
+    "mismatch_sample": {
+     "blood": [
+      196.35,
+      278.27,
+      429.75
+     ],
+     "engine": [
+      196.35,
+      63.59,
+      437.22
+     ]
+    }
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1810,
+    "median_s": 0.10258652100128529,
+    "runs_s": [
+     0.10346279200166464,
+     0.10171025000090594
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1810,
+    "median_s": 0.24811981250059034,
+    "runs_s": [
+     0.24694383300084155,
+     0.24929579200033913
+    ]
+   }
+  }
+ },
+ "catalog_slice_wh_cities": {
+  "id": "catalog_slice_wh_cities",
+  "dataset": "catalog",
+  "selector": "$.regions['north-00'].warehouses[*].city",
+  "category": "slice",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.029377208000369137,
+    "runs_s": [
+     0.029377208000369137,
+     0.02905612500035204,
+     0.02947945800042362
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.1700036040001578,
+    "runs_s": [
+     0.17043208299946855,
+     0.16957512500084704
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.3156089169988263,
+    "runs_s": [
+     0.314313625000068,
+     0.31690420899758465
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.10222266650089296,
+    "runs_s": [
+     0.10097658300219337,
+     0.10346874999959255
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.10918893750022107,
+    "runs_s": [
+     0.11025279200111981,
+     0.10812508299932233
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.20633887500116543,
+    "runs_s": [
+     0.20564770800046972,
+     0.20703004200186115
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.10251183299988043,
+    "runs_s": [
+     0.10316504100046586,
+     0.10185862499929499
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.2455935630005115,
+    "runs_s": [
+     0.2454515839999658,
+     0.24573554200105718
+    ]
+   }
+  }
+ },
+ "catalog_union_products": {
+  "id": "catalog_union_products",
+  "dataset": "catalog",
+  "selector": "$.products[0,10,20].name",
+  "category": "union",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.029310999998415355,
+    "runs_s": [
+     0.029115041998011293,
+     0.029310999998415355,
+     0.02941070800079615
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.17140560450025077,
+    "runs_s": [
+     0.1713850000014645,
+     0.17142620899903704
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.2988743335008621,
+    "runs_s": [
+     0.30058704200200737,
+     0.2971616249997169
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.1016643130005832,
+    "runs_s": [
+     0.10200354200060247,
+     0.10132508400056395
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.11065810350009997,
+    "runs_s": [
+     0.11086829099804163,
+     0.11044791600215831
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.2081982705003611,
+    "runs_s": [
+     0.2082512080014567,
+     0.20814533299926552
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.10376245849874977,
+    "runs_s": [
+     0.10282383400044637,
+     0.10470108299705316
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.24444570850027958,
+    "runs_s": [
+     0.2446724590008671,
+     0.24421895799969207
+    ]
+   }
+  }
+ },
+ "catalog_rec_managers": {
+  "id": "catalog_rec_managers",
+  "dataset": "catalog",
+  "selector": "$..manager",
+  "category": "recursive",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.03391691599972546,
+    "runs_s": [
+     0.03391691599972546,
+     0.03385270799844875,
+     0.0340040000010049
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 1.4198052704996371,
+    "runs_s": [
+     1.4245071250006731,
+     1.4151034159986011
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 2.1033552500011865,
+    "runs_s": [
+     2.1123268340015784,
+     2.0943836660007946
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.16820052100047178,
+    "runs_s": [
+     0.16756350000287057,
+     0.168837541998073
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.2668200624993915,
+    "runs_s": [
+     0.2669154579998576,
+     0.2667246669989254
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.30509060399890586,
+    "runs_s": [
+     0.30472849999932805,
+     0.3054527079984837
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.13477872949988523,
+    "runs_s": [
+     0.13611566699910327,
+     0.1334417920006672
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 40,
+    "median_s": 0.28861862500161806,
+    "runs_s": [
+     0.2893692090001423,
+     0.2878680410030938
+    ]
+   }
+  }
+ },
+ "catalog_rec_wh_cities": {
+  "id": "catalog_rec_wh_cities",
+  "dataset": "catalog",
+  "selector": "$..warehouses[*].city",
+  "category": "recursive",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.03332695800054353,
+    "runs_s": [
+     0.033706041998812,
+     0.03329370800202014,
+     0.03332695800054353
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 1.4083668330004002,
+    "runs_s": [
+     1.4092548330008867,
+     1.4074788329999137
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 2.1108532914986426,
+    "runs_s": [
+     2.1076986249972833,
+     2.114007958000002
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.16950862550038437,
+    "runs_s": [
+     0.17050795899922377,
+     0.16850929200154496
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.26846616649891075,
+    "runs_s": [
+     0.26956649999920046,
+     0.26736583299862104
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.32430720850061334,
+    "runs_s": [
+     0.32295408400023007,
+     0.3256603330009966
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.13458243750028487,
+    "runs_s": [
+     0.1367460410001513,
+     0.13241883400041843
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 120,
+    "median_s": 0.2936635000005481,
+    "runs_s": [
+     0.2880897499999264,
+     0.29923725000116974
+    ]
+   }
+  }
+ },
+ "catalog_filter_active_price": {
+  "id": "catalog_filter_active_price",
+  "dataset": "catalog",
+  "selector": "$.products[?(@.active == true && @.price < 40)].name",
+  "category": "filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 2495,
+    "median_s": 0.0355165830005717,
+    "runs_s": [
+     0.035594167002273025,
+     0.03531841700169025,
+     0.0355165830005717
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 2495,
+    "median_s": 0.34788633350035525,
+    "runs_s": [
+     0.34834779200173216,
+     0.34742487499897834
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 2495,
+    "median_s": 0.7082306044976576,
+    "runs_s": [
+     0.7059515419969102,
+     0.710509666998405
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 2495,
+    "median_s": 0.13022147949959617,
+    "runs_s": [
+     0.13027475000126287,
+     0.13016820899792947
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 2495,
+    "median_s": 0.1336202914990281,
+    "runs_s": [
+     0.1319252499997674,
+     0.1353153329982888
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 2495,
+    "median_s": 0.30972256250061037,
+    "runs_s": [
+     0.3088035000000673,
+     0.31064162500115344
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 2495,
+    "median_s": 0.11062952099928225,
+    "runs_s": [
+     0.11188291700091213,
+     0.10937612499765237
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 2495,
+    "median_s": 0.2556216035009129,
+    "runs_s": [
+     0.253820916001132,
+     0.2574222910006938
+    ]
+   }
+  }
+ },
+ "catalog_filter_dim_w": {
+  "id": "catalog_filter_dim_w",
+  "dataset": "catalog",
+  "selector": "$.products[?(@.dimensions.w > 120)].id",
+  "category": "filter_nested",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 23303,
+    "median_s": 0.04550675000064075,
+    "runs_s": [
+     0.07157562499924097,
+     0.04550675000064075,
+     0.04286162499920465
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 23303,
+    "median_s": 0.7011452499991719,
+    "runs_s": [
+     0.5043707080003514,
+     0.8979197919979924
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 23303,
+    "median_s": 0.8457799999996496,
+    "runs_s": [
+     0.9515942090001772,
+     0.739965790999122
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 23303,
+    "median_s": 0.13989697899887688,
+    "runs_s": [
+     0.14081133299987414,
+     0.1389826249978796
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 23303,
+    "median_s": 0.41662297950097127,
+    "runs_s": [
+     0.4113554169998679,
+     0.42189054200207465
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 23303,
+    "median_s": 0.3250344584994309,
+    "runs_s": [
+     0.3174664589969325,
+     0.33260245800192934
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 23303,
+    "median_s": 0.12925981300031708,
+    "runs_s": [
+     0.12666154199905577,
+     0.1318580840015784
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 23303,
+    "median_s": 0.2648660415015911,
+    "runs_s": [
+     0.2718328750015644,
+     0.2578992080016178
+    ]
+   }
+  }
+ },
+ "catalog_filter_supplier": {
+  "id": "catalog_filter_supplier",
+  "dataset": "catalog",
+  "selector": "$.products[?(@.supplier.country == 'DE' && @.supplier.rating > 4.5)].name",
+  "category": "filter_nested",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 439,
+    "median_s": 0.03848512499826029,
+    "runs_s": [
+     0.03891366600146284,
+     0.03848512499826029,
+     0.037600625000777654
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 439,
+    "median_s": 0.28982545799954096,
+    "runs_s": [
+     0.2898207910002384,
+     0.28983012499884353
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 439,
+    "median_s": 0.856883917002051,
+    "runs_s": [
+     0.865199334002682,
+     0.84856850000142
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 439,
+    "median_s": 0.12651639550131222,
+    "runs_s": [
+     0.1268793330018525,
+     0.12615345800077193
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 439,
+    "median_s": 0.13442437500089,
+    "runs_s": [
+     0.12754537500222796,
+     0.14130337499955203
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 439,
+    "median_s": 0.29866260399830935,
+    "runs_s": [
+     0.30324874999860185,
+     0.29407645799801685
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 439,
+    "median_s": 0.13870002050134644,
+    "runs_s": [
+     0.14092633300242596,
+     0.13647370800026692
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 439,
+    "median_s": 0.2593505834993266,
+    "runs_s": [
+     0.2596087499987334,
+     0.2590924169999198
+    ]
+   }
+  }
+ },
+ "catalog_recfilter_supplier": {
+  "id": "catalog_recfilter_supplier",
+  "dataset": "catalog",
+  "selector": "$..[?(@.rating > 4.7 && @.country == 'DE')].name",
+  "category": "recursive_filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 255,
+    "median_s": 0.04168141599802766,
+    "runs_s": [
+     0.043495999998413026,
+     0.04108358300072723,
+     0.04168141599802766
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 255,
+    "median_s": 3.081952562000879,
+    "runs_s": [
+     3.088510416000645,
+     3.075394708001113
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 255,
+    "median_s": 5.583714895999947,
+    "runs_s": [
+     5.581997334000334,
+     5.585432457999559
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 255,
+    "median_s": 0.7658948744992813,
+    "runs_s": [
+     0.7693536660008249,
+     0.7624360829977377
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 255,
+    "median_s": 0.49541141649933707,
+    "runs_s": [
+     0.5035734160010179,
+     0.4872494169976562
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 255,
+    "median_s": 0.5032605625001452,
+    "runs_s": [
+     0.5003778329992201,
+     0.5061432920010702
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 255,
+    "median_s": 0.6147079379989009,
+    "runs_s": [
+     0.61642666699845,
+     0.6129892089993518
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 255,
+    "median_s": 0.3393988130010257,
+    "runs_s": [
+     0.3409209590026876,
+     0.3378766669993638
+    ]
+   }
+  }
+ },
+ "catalog_recfilter_stock": {
+  "id": "catalog_recfilter_stock",
+  "dataset": "catalog",
+  "selector": "$..[?(@.qty > 80)].warehouse",
+  "category": "recursive_filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 24766,
+    "median_s": 0.0445682499994291,
+    "runs_s": [
+     0.0451241669979936,
+     0.0445682499994291,
+     0.04404608299955726
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 24766,
+    "median_s": 2.960044770999957,
+    "runs_s": [
+     2.9657023340005253,
+     2.954387207999389
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 24766,
+    "median_s": 4.1689294165007595,
+    "runs_s": [
+     4.13920387500184,
+     4.198654957999679
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 24766,
+    "median_s": 0.6011411249983212,
+    "runs_s": [
+     0.5999544999976933,
+     0.602327749998949
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 24766,
+    "median_s": 0.7418069374998595,
+    "runs_s": [
+     0.738118500001292,
+     0.745495374998427
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 24766,
+    "median_s": 0.5033192084993061,
+    "runs_s": [
+     0.500106916999357,
+     0.5065314999992552
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 24766,
+    "median_s": 0.3967303540011926,
+    "runs_s": [
+     0.3998662920021161,
+     0.3935944160002691
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 24766,
+    "median_s": 0.3532369374988775,
+    "runs_s": [
+     0.35470100000020466,
+     0.3517728749975504
+    ]
+   }
+  }
+ },
+ "catalog_filter_negation": {
+  "id": "catalog_filter_negation",
+  "dataset": "catalog",
+  "selector": "$.products[?!(@.active == true)].sku",
+  "category": "filter_negation",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 5429,
+    "median_s": 0.035931875001551816,
+    "runs_s": [
+     0.03586233400346828,
+     0.03605804199833074,
+     0.035931875001551816
+    ]
+   },
+   "python_ng": {
+    "error": "error: JsonPathParserError: Parse error at 1:23 near token == (FILTER_OP)",
+    "rc": 2
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 5429,
+    "median_s": 0.5002415625003778,
+    "runs_s": [
+     0.4916904160018021,
+     0.5087927089989535
+    ]
+   },
+   "node_plus": {
+    "ok": false,
+    "value_count": 0,
+    "median_s": 0.10007541649974883,
+    "runs_s": [
+     0.099845999997342,
+     0.10030483300215565
+    ],
+    "mismatch_sample": {
+     "blood": [
+      "CAT-0000000",
+      "CAT-0000007",
+      "CAT-0000014"
+     ],
+     "engine": []
+    }
+   },
+   "node_jsonpath": {
+    "error": "error: Error: Lexical error on line 1. Unrecognized text.\n$.products[?!(@.active == true)\n-----------^",
+    "rc": 2
+   },
+   "java_jayway": {
+    "error": "SLF4J(W): No SLF4J providers were found.\nSLF4J(W): Defaulting to no-operation (NOP) logger implementation\nSLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.\nerror: com.jayway.jsonpath.InvalidPathException: Could not parse",
+    "rc": 2
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 5429,
+    "median_s": 0.11285750000024564,
+    "runs_s": [
+     0.11116283400042448,
+     0.11455216600006679
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 5429,
+    "median_s": 0.2697706875005679,
+    "runs_s": [
+     0.26677387499876204,
+     0.2727675000023737
+    ]
+   }
+  }
+ },
+ "numeric_path_meta": {
+  "id": "numeric_path_meta",
+  "dataset": "numeric",
+  "selector": "$.meta.name",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.021666374999767868,
+    "runs_s": [
+     0.022611625001445645,
+     0.021666374999767868,
+     0.021565291997831082
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.1030863744999806,
+    "runs_s": [
+     0.10287470800176379,
+     0.1032980409981974
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.12370697950063914,
+    "runs_s": [
+     0.12346762499873876,
+     0.12394633400253952
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.0625558749998163,
+    "runs_s": [
+     0.06255429199882201,
+     0.06255745800081058
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.06979650000175752,
+    "runs_s": [
+     0.06934416700096335,
+     0.07024883300255169
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.18409006250112725,
+    "runs_s": [
+     0.18443733300227905,
+     0.18374279199997545
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.043885520501135034,
+    "runs_s": [
+     0.0439839579994441,
+     0.043787083002825966
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.142001624999466,
+    "runs_s": [
+     0.1422636249990319,
+     0.14173962499990012
+    ]
+   }
+  }
+ },
+ "numeric_path_series": {
+  "id": "numeric_path_series",
+  "dataset": "numeric",
+  "selector": "$.series[0][59999]",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.02109112499965704,
+    "runs_s": [
+     0.02109112499965704,
+     0.021128458000021055,
+     0.02102737499808427
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.10223016700001608,
+    "runs_s": [
+     0.10352079200310982,
+     0.10093954199692234
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.12277612499929091,
+    "runs_s": [
+     0.12281229200016242,
+     0.12273995799841941
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.061818854499506415,
+    "runs_s": [
+     0.0617860419988574,
+     0.06185166700015543
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.06884029199864017,
+    "runs_s": [
+     0.06834004199845367,
+     0.06934054199882667
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.18464056249831629,
+    "runs_s": [
+     0.18421379099891055,
+     0.18506733399772202
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.044024208500559325,
+    "runs_s": [
+     0.044182708999869647,
+     0.043865708001249004
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.14324370799840835,
+    "runs_s": [
+     0.1443256249986007,
+     0.14216179099821602
+    ]
+   }
+  }
+ },
+ "numeric_path_matrix_neg": {
+  "id": "numeric_path_matrix_neg",
+  "dataset": "numeric",
+  "selector": "$.matrix[1199][-1]",
+  "category": "path",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.02096495799924014,
+    "runs_s": [
+     0.021055374996649334,
+     0.020930792001308873,
+     0.02096495799924014
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.1008144795014232,
+    "runs_s": [
+     0.100448334000248,
+     0.10118062500259839
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.12291804150117969,
+    "runs_s": [
+     0.12247916700289352,
+     0.12335691599946585
+    ]
+   },
+   "node_plus": {
+    "ok": false,
+    "value_count": 0,
+    "median_s": 0.062086312002065824,
+    "runs_s": [
+     0.06196004100274877,
+     0.06221258300138288
+    ],
+    "mismatch_sample": {
+     "blood": [
+      94044
+     ],
+     "engine": []
+    }
+   },
+   "node_jsonpath": {
+    "ok": false,
+    "value_count": 0,
+    "median_s": 0.0677474580006674,
+    "runs_s": [
+     0.06796174999908544,
+     0.06753316600224935
+    ],
+    "mismatch_sample": {
+     "blood": [
+      94044
+     ],
+     "engine": []
+    }
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.18438972900003137,
+    "runs_s": [
+     0.18441837499995017,
+     0.18436108300011256
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.04430243799833988,
+    "runs_s": [
+     0.04421695899873157,
+     0.044387916997948196
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 1,
+    "median_s": 0.14401468800133443,
+    "runs_s": [
+     0.14277279200177873,
+     0.14525658400089014
+    ]
+   }
+  }
+ },
+ "numeric_wild_points_x": {
+  "id": "numeric_wild_points_x",
+  "dataset": "numeric",
+  "selector": "$.points[*].x",
+  "category": "wildcard",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.024924915996962227,
+    "runs_s": [
+     0.024924915996962227,
+     0.024935999997978797,
+     0.024856166997778928
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.24198641599832627,
+    "runs_s": [
+     0.24067241599914269,
+     0.24330041599750984
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.37081510449934285,
+    "runs_s": [
+     0.3680204589982168,
+     0.3736097500004689
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.08979477049979323,
+    "runs_s": [
+     0.08981795799991232,
+     0.08977158299967414
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 2.9899104374999297,
+    "runs_s": [
+     2.95283958300206,
+     3.0269812919977994
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.24917270799960534,
+    "runs_s": [
+     0.2516112080011226,
+     0.2467342079980881
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.06058666649914812,
+    "runs_s": [
+     0.06054674999904819,
+     0.06062658299924806
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.1584488959997543,
+    "runs_s": [
+     0.1572918749989185,
+     0.15960591700059013
+    ]
+   }
+  }
+ },
+ "numeric_wild_series_500": {
+  "id": "numeric_wild_series_500",
+  "dataset": "numeric",
+  "selector": "$.series[*][500]",
+  "category": "wildcard",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 6,
+    "median_s": 0.021114625000336673,
+    "runs_s": [
+     0.021114625000336673,
+     0.021060333001514664,
+     0.021206749999691965
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 6,
+    "median_s": 0.10042616650025593,
+    "runs_s": [
+     0.10058858300180873,
+     0.10026374999870313
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 6,
+    "median_s": 0.12185577099808143,
+    "runs_s": [
+     0.12160941699767136,
+     0.12210212499849149
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 6,
+    "median_s": 0.06284539550142654,
+    "runs_s": [
+     0.061625958001968684,
+     0.06406483300088439
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 6,
+    "median_s": 0.07804077100081486,
+    "runs_s": [
+     0.07734379199973773,
+     0.07873775000189198
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 6,
+    "median_s": 0.19537120799941476,
+    "runs_s": [
+     0.20375649999914458,
+     0.18698591599968495
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 6,
+    "median_s": 0.0447907710004074,
+    "runs_s": [
+     0.044922875000338536,
+     0.04465866700047627
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 6,
+    "median_s": 0.14331293699797243,
+    "runs_s": [
+     0.1432325409987243,
+     0.14339333299722057
+    ]
+   }
+  }
+ },
+ "numeric_slice_series": {
+  "id": "numeric_slice_series",
+  "dataset": "numeric",
+  "selector": "$.series[2][1000:30000:7]",
+  "category": "slice",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 4143,
+    "median_s": 0.021506583998416318,
+    "runs_s": [
+     0.021506583998416318,
+     0.02179654199790093,
+     0.021500165999896126
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 4143,
+    "median_s": 0.1073761875013588,
+    "runs_s": [
+     0.10670404200209305,
+     0.10804833300062455
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 4143,
+    "median_s": 0.12902870849939063,
+    "runs_s": [
+     0.1298326249998354,
+     0.12822479199894588
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 4143,
+    "median_s": 0.06787729149982624,
+    "runs_s": [
+     0.0675833329987654,
+     0.06817125000088708
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 4143,
+    "median_s": 0.08008250050079369,
+    "runs_s": [
+     0.07918170899938559,
+     0.08098329200220178
+    ]
+   },
+   "java_jayway": {
+    "ok": false,
+    "value_count": 29000,
+    "median_s": 0.21564235399819154,
+    "runs_s": [
+     0.21593466599733802,
+     0.21535004199904506
+    ],
+    "mismatch_sample": {
+     "blood": [
+      513,
+      617,
+      123
+     ],
+     "engine": [
+      513,
+      932,
+      909
+     ]
+    }
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 4143,
+    "median_s": 0.04571449949980888,
+    "runs_s": [
+     0.046651332999317674,
+     0.04477766600030009
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 4143,
+    "median_s": 0.1440765415009082,
+    "runs_s": [
+     0.1439499580010306,
+     0.1442031250007858
+    ]
+   }
+  }
+ },
+ "numeric_slice_points_y": {
+  "id": "numeric_slice_points_y",
+  "dataset": "numeric",
+  "selector": "$.points[1000:60000:17].y",
+  "category": "slice",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3471,
+    "median_s": 0.022935958000743994,
+    "runs_s": [
+     0.02265720800278359,
+     0.022935958000743994,
+     0.023053041997627588
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3471,
+    "median_s": 0.11168054150220996,
+    "runs_s": [
+     0.11257445800220012,
+     0.11078662500221981
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3471,
+    "median_s": 0.136917750001885,
+    "runs_s": [
+     0.13690237500122748,
+     0.1369331250025425
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3471,
+    "median_s": 0.06969133349957701,
+    "runs_s": [
+     0.07026937499904307,
+     0.06911329200011096
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3471,
+    "median_s": 0.09008412550065259,
+    "runs_s": [
+     0.09011866700166138,
+     0.0900495839996438
+    ]
+   },
+   "java_jayway": {
+    "ok": false,
+    "value_count": 59000,
+    "median_s": 0.24541427099939028,
+    "runs_s": [
+     0.24497962500026915,
+     0.2458489169985114
+    ],
+    "mismatch_sample": {
+     "blood": [
+      484,
+      600,
+      298
+     ],
+     "engine": [
+      484,
+      706,
+      405
+     ]
+    }
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3471,
+    "median_s": 0.04924041649974242,
+    "runs_s": [
+     0.05000624999956926,
+     0.04847458299991558
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3471,
+    "median_s": 0.14493785450031282,
+    "runs_s": [
+     0.14501387500058627,
+     0.14486183400003938
+    ]
+   }
+  }
+ },
+ "numeric_union_points": {
+  "id": "numeric_union_points",
+  "dataset": "numeric",
+  "selector": "$.points[0,1,2].label",
+  "category": "union",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.021259166998788714,
+    "runs_s": [
+     0.021353125001041917,
+     0.021259166998788714,
+     0.02122850000159815
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.10055647900117037,
+    "runs_s": [
+     0.10123758299960173,
+     0.09987537500273902
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.12501395850085828,
+    "runs_s": [
+     0.12162375000116299,
+     0.12840416700055357
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.06216339599814091,
+    "runs_s": [
+     0.06229195799824083,
+     0.062034833998040995
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.0753012295026565,
+    "runs_s": [
+     0.07438429200192331,
+     0.07621816700338968
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.21654852099891286,
+    "runs_s": [
+     0.21257999999943422,
+     0.2205170419983915
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.04489893749814655,
+    "runs_s": [
+     0.0447104999984731,
+     0.04508737499782001
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3,
+    "median_s": 0.14679291699940222,
+    "runs_s": [
+     0.14604083399899537,
+     0.14754499999980908
+    ]
+   }
+  }
+ },
+ "numeric_filter_xy": {
+  "id": "numeric_filter_xy",
+  "dataset": "numeric",
+  "selector": "$.points[?(@.x > 800 && @.y < 200)].label",
+  "category": "filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 2700,
+    "median_s": 0.02529100000174367,
+    "runs_s": [
+     0.025288291999459034,
+     0.02529100000174367,
+     0.025520375002088258
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 2700,
+    "median_s": 0.2779338540003664,
+    "runs_s": [
+     0.2791299579985207,
+     0.2767377500022121
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 2700,
+    "median_s": 0.7373338750003313,
+    "runs_s": [
+     0.7312245000030089,
+     0.7434432499976538
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 2700,
+    "median_s": 0.09698835400195094,
+    "runs_s": [
+     0.09755708300144761,
+     0.09641962500245427
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 2700,
+    "median_s": 0.09671881249960279,
+    "runs_s": [
+     0.09763737500179559,
+     0.09580024999740999
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 2700,
+    "median_s": 0.2849017294993246,
+    "runs_s": [
+     0.2888967090002552,
+     0.28090674999839393
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 2700,
+    "median_s": 0.05641606300196145,
+    "runs_s": [
+     0.05748329200287117,
+     0.05534883400105173
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 2700,
+    "median_s": 0.15229025000007823,
+    "runs_s": [
+     0.1521143749996554,
+     0.15246612500050105
+    ]
+   }
+  }
+ },
+ "numeric_filter_z": {
+  "id": "numeric_filter_z",
+  "dataset": "numeric",
+  "selector": "$.points[?(@.z >= 95)].x",
+  "category": "filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 3527,
+    "median_s": 0.025709917001222493,
+    "runs_s": [
+     0.025541499999235384,
+     0.026205292000668123,
+     0.025709917001222493
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 3527,
+    "median_s": 0.2571457294998254,
+    "runs_s": [
+     0.2568105000027572,
+     0.2574809589968936
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 3527,
+    "median_s": 0.4605951454996102,
+    "runs_s": [
+     0.46063883299939334,
+     0.4605514579998271
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 3527,
+    "median_s": 0.0947745000012219,
+    "runs_s": [
+     0.09506725000028382,
+     0.09448175000215997
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 3527,
+    "median_s": 0.09510002150091168,
+    "runs_s": [
+     0.09532045900050434,
+     0.09487958400131902
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 3527,
+    "median_s": 0.2639126664998912,
+    "runs_s": [
+     0.2716052920004586,
+     0.25622004099932383
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 3527,
+    "median_s": 0.060134291499707615,
+    "runs_s": [
+     0.051961166002001846,
+     0.06830741699741338
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 3527,
+    "median_s": 0.15129133299888053,
+    "runs_s": [
+     0.15197845799775678,
+     0.1506042080000043
+    ]
+   }
+  }
+ },
+ "numeric_filter_or": {
+  "id": "numeric_filter_or",
+  "dataset": "numeric",
+  "selector": "$.points[?(@.label == 'hot' || @.label == 'cold')].z",
+  "category": "filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 34788,
+    "median_s": 0.02816295799857471,
+    "runs_s": [
+     0.02816295799857471,
+     0.028209374999278225,
+     0.02807100000063656
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 34788,
+    "median_s": 0.4344268959994224,
+    "runs_s": [
+     0.4377181669988204,
+     0.43113562500002445
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 34788,
+    "median_s": 0.9125461874991743,
+    "runs_s": [
+     0.9248178749985527,
+     0.9002744999997958
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 34788,
+    "median_s": 0.11650385399843799,
+    "runs_s": [
+     0.11686658299731789,
+     0.11614112499955809
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 34788,
+    "median_s": 0.927270000000135,
+    "runs_s": [
+     0.813034124999831,
+     1.0415058750004391
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 34788,
+    "median_s": 0.8013392289994954,
+    "runs_s": [
+     0.6823960000001534,
+     0.9202824579988373
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 34788,
+    "median_s": 0.15459181249934772,
+    "runs_s": [
+     0.16526908300147625,
+     0.1439145419972192
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 34788,
+    "median_s": 0.2994471665006131,
+    "runs_s": [
+     0.39070962500045425,
+     0.20818470800077193
+    ]
+   }
+  }
+ },
+ "numeric_rec_labels": {
+  "id": "numeric_rec_labels",
+  "dataset": "numeric",
+  "selector": "$..label",
+  "category": "recursive",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.02669166600026074,
+    "runs_s": [
+     0.02669166600026074,
+     0.026441499998327345,
+     0.026741583002149127
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 1.4062539164988266,
+    "runs_s": [
+     1.40536683299797,
+     1.4071409999996831
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 1.0262832500011427,
+    "runs_s": [
+     0.9925388750016282,
+     1.0600276250006573
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.12599729200155707,
+    "runs_s": [
+     0.1298920420013019,
+     0.12210254200181225
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.22972691650102206,
+    "runs_s": [
+     0.23607429199910257,
+     0.22337954100294155
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.3504667500001233,
+    "runs_s": [
+     0.34642183300093166,
+     0.3545116669993149
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.06401708349949331,
+    "runs_s": [
+     0.06501854199814261,
+     0.06301562500084401
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 70000,
+    "median_s": 0.17998197949964378,
+    "runs_s": [
+     0.17947254200043972,
+     0.18049141699884785
+    ]
+   }
+  }
+ },
+ "numeric_recfilter_points": {
+  "id": "numeric_recfilter_points",
+  "dataset": "numeric",
+  "selector": "$..[?(@.z > 98 && @.x > 700)].label",
+  "category": "recursive_filter",
+  "engines": {
+   "blood": {
+    "ok": true,
+    "value_count": 202,
+    "median_s": 0.02692162500170525,
+    "runs_s": [
+     0.027090874998975778,
+     0.026891041001363192,
+     0.02692162500170525
+    ]
+   },
+   "python_ng": {
+    "ok": true,
+    "value_count": 202,
+    "median_s": 2.538728292000087,
+    "runs_s": [
+     2.564952666998579,
+     2.5125039170015953
+    ]
+   },
+   "python_jsonpath": {
+    "ok": true,
+    "value_count": 202,
+    "median_s": 4.392258312500417,
+    "runs_s": [
+     3.960361958001158,
+     4.824154666999675
+    ]
+   },
+   "node_plus": {
+    "ok": true,
+    "value_count": 202,
+    "median_s": 0.9409053330018651,
+    "runs_s": [
+     1.0861351660023502,
+     0.79567550000138
+    ]
+   },
+   "node_jsonpath": {
+    "ok": true,
+    "value_count": 202,
+    "median_s": 0.41406602050119545,
+    "runs_s": [
+     0.4288718330026313,
+     0.3992602079997596
+    ]
+   },
+   "java_jayway": {
+    "ok": true,
+    "value_count": 202,
+    "median_s": 0.43178708299819846,
+    "runs_s": [
+     0.48500837499886984,
+     0.3785657909975271
+    ]
+   },
+   "go_ojg": {
+    "ok": true,
+    "value_count": 202,
+    "median_s": 0.5570503749986528,
+    "runs_s": [
+     0.5047510829972452,
+     0.6093496670000604
+    ]
+   },
+   "go_theory": {
+    "ok": true,
+    "value_count": 202,
+    "median_s": 0.2250982710011158,
+    "runs_s": [
+     0.22702358300011838,
+     0.2231729590021132
+    ]
+   }
+  }
+ }
+}
