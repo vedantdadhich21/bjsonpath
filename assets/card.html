@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>bjsonpath card</title>
+<style>
+  @font-face { font-family: "JBM"; src: url("fonts/JetBrainsMono-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "JBM"; src: url("fonts/JetBrainsMono-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "JBM"; src: url("fonts/JetBrainsMono-ExtraBold.ttf"); font-weight: 800; }
+  @font-face { font-family: "Anton"; src: url("fonts/Anton-Regular.ttf"); font-weight: 400; }
+
+  :root {
+    --bg: #0b0b0d;
+    --panel: #121215;
+    --ink: #f2efe8;
+    --muted: #8b8b91;
+    --dim: #5e5e64;
+    --line: #26262b;
+    --red: #dc1f3a;
+    --red-deep: #7d1422;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 1600px;
+    height: 900px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "JBM", monospace;
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+
+  .card {
+    position: relative;
+    width: 1600px;
+    height: 900px;
+    padding: 54px 72px 42px;
+    display: flex;
+    flex-direction: column;
+    background:
+      radial-gradient(900px 560px at 87% -8%, rgba(220, 31, 58, 0.13), transparent 68%),
+      radial-gradient(700px 500px at -5% 105%, rgba(220, 31, 58, 0.055), transparent 65%),
+      var(--bg);
+  }
+
+  .card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(255,255,255,0.016) 0px, rgba(255,255,255,0.016) 1px, transparent 1px, transparent 4px);
+    mix-blend-mode: screen;
+  }
+
+  .card::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    right: 30px;
+    top: 30px;
+    bottom: 30px;
+    border: 1px solid rgba(255,255,255,0.055);
+    pointer-events: none;
+  }
+
+  header, main, footer { position: relative; z-index: 2; }
+
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+  }
+
+  .brand { display: flex; align-items: center; gap: 14px; }
+
+  .drop { width: 24px; height: 30px; flex: none; }
+
+  .wordmark {
+    font-family: "Anton", sans-serif;
+    font-size: 31px;
+    letter-spacing: 1.2px;
+    line-height: 1;
+    color: var(--ink);
+    transform: translateY(-1px);
+  }
+
+  .brand-rule { width: 1px; height: 22px; background: #35353b; margin: 0 4px 0 6px; }
+
+  .brand-sub { font-size: 13px; font-weight: 400; color: var(--muted); letter-spacing: 0.1px; }
+
+  .status {
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 1.25px;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .status .dot { width: 7px; height: 7px; background: var(--red); border-radius: 50%; box-shadow: 0 0 12px rgba(220,31,58,.8); }
+
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 610px 1fr;
+    column-gap: 72px;
+    padding-top: 50px;
+  }
+
+  /* ---------- left: compliance hero ---------- */
+
+  .left { display: flex; flex-direction: column; }
+
+  .eyebrow {
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+    color: var(--red);
+  }
+
+  .hero {
+    margin-top: 18px;
+    font-weight: 800;
+    font-size: 132px;
+    line-height: 0.92;
+    letter-spacing: -6px;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .hero .slash { color: var(--red); margin: 0 2px; }
+
+  .tags { display: flex; align-items: center; gap: 10px; margin-top: 26px; }
+
+  .tag-solid {
+    background: var(--red);
+    color: #0b0b0d;
+    font-weight: 800;
+    font-size: 13.5px;
+    letter-spacing: 0.9px;
+    padding: 8px 11px 7px;
+  }
+
+  .tag-line {
+    border: 1px solid #3a3a41;
+    color: #c8c6c1;
+    font-weight: 700;
+    font-size: 12.5px;
+    letter-spacing: 0.9px;
+    padding: 7px 10px 6px;
+  }
+
+  .lede {
+    margin-top: 24px;
+    max-width: 560px;
+    color: #bcbab5;
+    font-size: 15.5px;
+    line-height: 1.68;
+    font-weight: 400;
+  }
+  .lede b { color: var(--ink); font-weight: 700; }
+
+  .terminal {
+    margin-top: 38px;
+    background: #121215;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    overflow: hidden;
+    width: 574px;
+  }
+
+  .terminal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 16px 10px;
+    border-bottom: 1px solid var(--line);
+    color: var(--dim);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+  }
+  .terminal-head .live { color: #9b9aa0; }
+
+  .terminal-body { padding: 16px 16px 17px; font-size: 14px; line-height: 1.75; }
+  .cmd { color: #d9d6d0; white-space: nowrap; }
+  .prompt { color: var(--red); font-weight: 700; margin-right: 8px; }
+  .out { color: var(--red); font-weight: 700; white-space: nowrap; margin-top: 2px; }
+  .out .dim { color: var(--dim); font-weight: 400; }
+
+  .left-note {
+    margin-top: auto;
+    padding-bottom: 4px;
+    font-size: 12.5px;
+    color: var(--dim);
+    letter-spacing: 0.15px;
+  }
+  .left-note b { color: #a9a7a3; font-weight: 700; }
+
+  /* ---------- right: benchmark ---------- */
+
+  .right { display: flex; flex-direction: column; min-width: 0; }
+
+  .right-head { display: flex; align-items: flex-end; justify-content: space-between; }
+
+  .right-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    color: var(--muted);
+  }
+  .right-eyebrow span { color: var(--red); }
+
+  .right-title {
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-size: 46px;
+    line-height: 0.95;
+    letter-spacing: 1.6px;
+    color: var(--ink);
+    margin-top: 8px;
+  }
+
+  .legend {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 11.5px;
+    color: var(--muted);
+    padding-bottom: 6px;
+    letter-spacing: 0.2px;
+  }
+  .legend .item { display: flex; align-items: center; gap: 7px; }
+  .swatch-red { width: 18px; height: 8px; background: var(--red); }
+  .swatch-hatch {
+    width: 18px; height: 8px;
+    background: repeating-linear-gradient(-45deg, #6e6e75 0px, #6e6e75 2px, transparent 2px, transparent 5px);
+    border: 1px solid #3a3a41;
+  }
+
+  .rows { margin-top: 30px; display: flex; flex-direction: column; gap: 0; }
+
+  .row { padding: 18px 0 17px; border-top: 1px solid var(--line); }
+  .row:first-child { border-top: 0; padding-top: 4px; }
+
+  .row-top { display: flex; align-items: baseline; justify-content: space-between; }
+
+  .engine { font-size: 16px; font-weight: 700; color: var(--ink); letter-spacing: -0.1px; }
+  .engine .lang { color: var(--dim); font-weight: 400; }
+  .engine .crate { font-weight: 400; color: #b9b7b2; }
+
+  .speed { font-size: 31px; font-weight: 800; color: var(--red); letter-spacing: -1.2px; line-height: 1; }
+  .speed .x { font-size: 23px; letter-spacing: -0.5px; }
+
+  .bar {
+    position: relative;
+    height: 10px;
+    margin-top: 12px;
+    width: 100%;
+    background: repeating-linear-gradient(-45deg, #7b7b83 0px, #7b7b83 3px, #1a1a1e 3px, #1a1a1e 8px);
+    border: 1px solid #33333a;
+    overflow: hidden;
+  }
+  .bar .fill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--red); box-shadow: 0 0 16px rgba(220,31,58,.35); }
+
+  .row-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.1px;
+  }
+  .row-meta b { color: #d6d3ce; font-weight: 700; }
+  .row-meta .ratio { color: var(--dim); }
+
+  .right-foot {
+    margin-top: auto;
+    padding-bottom: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11.5px;
+    color: var(--dim);
+    letter-spacing: 0.15px;
+  }
+  .right-foot b { color: #9d9ba0; font-weight: 700; }
+
+  footer {
+    margin-top: 24px;
+    border-top: 1px solid var(--line);
+    padding-top: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .repo { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--ink); }
+  .repo .arrow { color: var(--red); font-size: 20px; font-weight: 700; transform: translateY(-1px); }
+  .repo .at { color: var(--dim); font-weight: 400; }
+
+  .foot-right { display: flex; align-items: center; gap: 22px; font-size: 12px; color: var(--muted); }
+  .foot-right .sep { color: #38383e; }
+  .foot-right b { color: #d6d3ce; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="card">
+  <header>
+    <div class="brand">
+      <svg class="drop" viewBox="0 0 24 30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M12 1.2C12 1.2 3.1 11.2 3.1 17.1a8.9 8.9 0 0 0 17.8 0C20.9 11.2 12 1.2 12 1.2Z" fill="#dc1f3a"/>
+      </svg>
+      <div class="wordmark">BJSONPATH</div>
+      <div class="brand-rule"></div>
+      <div class="brand-sub">RFC 9535 JSONPath in Blood</div>
+    </div>
+    <div class="status"><span class="dot"></span>BLOOD 0.0.20 · PRE-ALPHA</div>
+  </header>
+
+  <main>
+    <section class="left">
+      <div class="eyebrow">OFFICIAL JSONPATH COMPLIANCE SUITE</div>
+      <div class="hero">753<span class="slash">/</span>753</div>
+      <div class="tags">
+        <div class="tag-solid">ALL CASES PASS</div>
+        <div class="tag-line">270 MUST-REJECT SELECTORS</div>
+      </div>
+      <p class="lede">
+        written from scratch in blood. <b>values and normalized paths</b> checked against every case of the official rfc 9535 suite.
+      </p>
+
+      <div class="terminal">
+        <div class="terminal-head"><span>CLI</span><span class="live">single binary · ~300 KB</span></div>
+        <div class="terminal-body">
+          <div class="cmd"><span class="prompt">$</span>bjsonpath '$.store.book[?@.price &lt; 10].title' store.json</div>
+          <div class="out">["A", "C"]<span class="dim">  // 2 matches</span></div>
+        </div>
+      </div>
+
+      <div class="left-note"><b>written in blood</b> · single-threaded · no unsafe</div>
+    </section>
+
+    <section class="right">
+      <div class="right-head">
+        <div>
+          <div class="right-eyebrow"><span>BENCHMARK</span> · 50 CASES · 3 DOCUMENTS · 9 ENGINES</div>
+          <div class="right-title">REALLY FAST</div>
+        </div>
+        <div class="legend">
+          <div class="item"><span class="swatch-red"></span>blood</div>
+          <div class="item"><span class="swatch-hatch"></span>rival</div>
+        </div>
+      </div>
+
+      <div class="rows">
+        <div class="row">
+          <div class="row-top">
+            <div class="engine"><span class="lang">rust</span> serde_json_path</div>
+            <div class="speed">2.75<span class="x">×</span></div>
+          </div>
+          <div class="bar"><div class="fill" style="width:36.4%"></div></div>
+          <div class="row-meta"><span>blood <b>1.30s</b></span><span class="ratio">2.62× geomean</span><span>serde_json_path <b>3.57s</b></span></div>
+        </div>
+
+        <div class="row">
+          <div class="row-top">
+            <div class="engine"><span class="lang">python</span> jsonpath-ng</div>
+            <div class="speed">24.95<span class="x">×</span></div>
+          </div>
+          <div class="bar"><div class="fill" style="width:4.0%"></div></div>
+          <div class="row-meta"><span>blood <b>1.30s</b></span><span class="ratio">12.78× geomean</span><span>jsonpath-ng <b>32.45s</b></span></div>
+        </div>
+
+        <div class="row">
+          <div class="row-top">
+            <div class="engine"><span class="lang">node</span> jsonpath-plus</div>
+            <div class="speed">6.82<span class="x">×</span></div>
+          </div>
+          <div class="bar"><div class="fill" style="width:14.6%"></div></div>
+          <div class="row-meta"><span>blood <b>1.30s</b></span><span class="ratio">4.69× geomean</span><span>jsonpath-plus <b>8.88s</b></span></div>
+        </div>
+
+        <div class="row">
+          <div class="row-top">
+            <div class="engine"><span class="lang">java</span> jayway json-path</div>
+            <div class="speed">9.59<span class="x">×</span></div>
+          </div>
+          <div class="bar"><div class="fill" style="width:10.4%"></div></div>
+          <div class="row-meta"><span>blood <b>1.30s</b></span><span class="ratio">9.13× geomean</span><span>jayway <b>12.48s</b></span></div>
+        </div>
+      </div>
+
+      <div class="right-foot"><span>41 cases where all 9 engines agree · <b>total wall time</b></span><span>blood all 50 cases: <b>1.56s</b></span></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="repo"><span class="at">github.com/</span>vedantdadhich21/bjsonpath <span class="arrow">↗</span></div>
+    <div class="foot-right">
+      <span><b>753/753</b> compliance</span><span class="sep">/</span>
+      <span><b>1.30s</b> vs <b>3.57s</b> rust</span><span class="sep">/</span>
+      <span>blood is pre-alpha</span>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

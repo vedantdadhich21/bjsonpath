@@ -13,6 +13,10 @@
 
 `bjsonpath` is a small native JSONPath engine and CLI written in Blood. It passes all 753 cases of the official RFC 9535 compliance suite — including the 270 selectors that must be rejected — and is the fastest implementation in a 50-case, 3-dataset benchmark against 8 other JSONPath libraries.
 
+<div align="center">
+  <img src="assets/bjsonpath-card.png" width="760" alt="bjsonpath card: 753/753 RFC 9535 compliance, 2.75x faster than Rust serde_json_path">
+</div>
+
 ```sh
 blood build --release --opt 3 -o bjsonpath
 
@@ -115,6 +119,7 @@ main_tests.blood    Blood unit tests
 cts_harness.py      official JSONPath CTS runner
 cts/                upstream compliance suite (BSD-2-Clause)
 bench/              broad suite, competitor harnesses, stress test, raw results
+assets/             social card (PNG + HTML source + fonts)
 ```
 
 ## Status
