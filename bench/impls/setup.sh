@@ -29,4 +29,11 @@ cd "$BENCH"
 # Node: jsonpath-plus and jsonpath.
 [ -d node_modules ] || npm install --silent jsonpath-plus jsonpath
 
+# Rust: serde_json_path (RFC 9535). Needs cargo on PATH (rustup).
+if command -v cargo >/dev/null 2>&1; then
+  (cd "$HERE/rust" && cargo build --release && cp target/release/rust_serde_json_path "$HERE/bin/rust_serde_json_path")
+else
+  echo "warning: cargo not found; skipping Rust serde_json_path harness" >&2
+fi
+
 echo "competitor implementations ready"

@@ -8,8 +8,8 @@
     "diff": 0,
     "error": 0
    },
-   "common_total_s": 1.2952673679901636,
-   "blood_total_on_common_s": 1.2952673679901636,
+   "common_total_s": 1.300544875986816,
+   "blood_total_on_common_s": 1.300544875986816,
    "total_speedup": 1.0,
    "geo_speedup": 1.0,
    "median_speedup": 1.0,
@@ -23,12 +23,12 @@
     "error": 2
    },
    "common_total_s": 32.449112041500484,
-   "blood_total_on_common_s": 1.2952673679901636,
-   "total_speedup": 25.052057083666842,
-   "geo_speedup": 12.84651412552998,
-   "median_speedup": 9.551098802125571,
-   "min_speedup": 4.730029121409122,
-   "max_speedup": 94.30070777077091
+   "blood_total_on_common_s": 1.300544875986816,
+   "total_speedup": 24.950397822204355,
+   "geo_speedup": 12.778038940828388,
+   "median_speedup": 9.138328352381382,
+   "min_speedup": 4.704866750675067,
+   "max_speedup": 92.77706060196289
   },
   "python_jsonpath": {
    "coverage": {
@@ -37,12 +37,12 @@
     "error": 0
    },
    "common_total_s": 55.366857232005714,
-   "blood_total_on_common_s": 1.2952673679901636,
-   "total_speedup": 42.74550459641177,
-   "geo_speedup": 21.900102318649108,
-   "median_speedup": 16.84487297825856,
-   "min_speedup": 5.709629760491293,
-   "max_speedup": 166.72682812610978
+   "blood_total_on_common_s": 1.300544875986816,
+   "total_speedup": 42.57204672771859,
+   "geo_speedup": 21.783369208281595,
+   "median_speedup": 16.116887021965017,
+   "min_speedup": 5.708822564140068,
+   "max_speedup": 168.5160088556389
   },
   "node_plus": {
    "coverage": {
@@ -51,12 +51,12 @@
     "error": 0
    },
    "common_total_s": 8.876053227511875,
-   "blood_total_on_common_s": 1.2952673679901636,
-   "total_speedup": 6.8526803398781215,
-   "geo_speedup": 4.719762111975297,
-   "median_speedup": 3.6100880970578206,
-   "min_speedup": 2.809989289164689,
-   "max_speedup": 34.949797159059564
+   "blood_total_on_common_s": 1.300544875986816,
+   "total_speedup": 6.8248727063546974,
+   "geo_speedup": 4.694604580585297,
+   "median_speedup": 3.5678144844666324,
+   "min_speedup": 2.9177672508400976,
+   "max_speedup": 34.38510193300399
   },
   "node_jsonpath": {
    "coverage": {
@@ -65,12 +65,12 @@
     "error": 2
    },
    "common_total_s": 13.586863481012188,
-   "blood_total_on_common_s": 1.2952673679901636,
-   "total_speedup": 10.48962076617016,
-   "geo_speedup": 6.571352339652443,
-   "median_speedup": 3.9975542002017344,
-   "min_speedup": 3.11797131334187,
-   "max_speedup": 119.95669064097672
+   "blood_total_on_common_s": 1.300544875986816,
+   "total_speedup": 10.447054716741603,
+   "geo_speedup": 6.536325361843519,
+   "median_speedup": 3.9847404633315193,
+   "min_speedup": 3.2502369682912335,
+   "max_speedup": 118.39060915702788
   },
   "java_jayway": {
    "coverage": {
@@ -79,12 +79,12 @@
     "error": 3
    },
    "common_total_s": 12.477441124494362,
-   "blood_total_on_common_s": 1.2952673679901636,
-   "total_speedup": 9.63310080439633,
-   "geo_speedup": 9.180994931904173,
-   "median_speedup": 8.534743453565454,
-   "min_speedup": 6.195583294072384,
-   "max_speedup": 28.453659911719857
+   "blood_total_on_common_s": 1.300544875986816,
+   "total_speedup": 9.594010445065834,
+   "geo_speedup": 9.132057895945355,
+   "median_speedup": 8.419271995157311,
+   "min_speedup": 6.619095596291687,
+   "max_speedup": 28.176320385121436
   },
   "go_ojg": {
    "coverage": {
@@ -93,12 +93,12 @@
     "error": 0
    },
    "common_total_s": 7.542936896003084,
-   "blood_total_on_common_s": 1.2952673679901636,
-   "total_speedup": 5.823459374034324,
-   "geo_speedup": 3.962236949392128,
-   "median_speedup": 3.3844229527940617,
-   "min_speedup": 2.0255128281313888,
-   "max_speedup": 30.27795442982677
+   "blood_total_on_common_s": 1.300544875986816,
+   "total_speedup": 5.799828237591357,
+   "geo_speedup": 3.94111721961252,
+   "median_speedup": 3.22908030571654,
+   "min_speedup": 2.06164368343803,
+   "max_speedup": 30.602873539752085
   },
   "go_theory": {
    "coverage": {
@@ -107,103 +107,125 @@
     "error": 0
    },
    "common_total_s": 9.918861543506864,
-   "blood_total_on_common_s": 1.2952673679901636,
-   "total_speedup": 7.657771506200864,
-   "geo_speedup": 7.5695830863568325,
-   "median_speedup": 7.899109633612132,
-   "min_speedup": 5.820368220052227,
-   "max_speedup": 10.632660337588392
+   "blood_total_on_common_s": 1.300544875986816,
+   "total_speedup": 7.626696876553928,
+   "geo_speedup": 7.529235285008741,
+   "median_speedup": 7.646343616014383,
+   "min_speedup": 5.759389086101414,
+   "max_speedup": 10.529023160731084
+  },
+  "rust_serde_json_path": {
+   "coverage": {
+    "ok": 50,
+    "diff": 0,
+    "error": 0
+   },
+   "common_total_s": 3.5703613965051773,
+   "blood_total_on_common_s": 1.300544875986816,
+   "total_speedup": 2.7452811990021413,
+   "geo_speedup": 2.618358531754173,
+   "median_speedup": 2.8632200143739404,
+   "min_speedup": 1.6541300413599467,
+   "max_speedup": 4.756505417633148
   }
  },
  "categories": {
   "filter": {
    "cases": 8,
-   "blood_total_s": 0.2420942910030135,
-   "python_ng": 9.743308443548129,
-   "python_jsonpath": 19.92670118531513,
-   "node_plus": 3.7725775145731637,
-   "node_jsonpath": 5.922326146058225,
-   "java_jayway": 10.289588650496166,
-   "go_ojg": 3.1200053261785903,
-   "go_theory": 7.20900744519953
+   "blood_total_s": 0.25075099899913766,
+   "python_ng": 9.424115671704154,
+   "python_jsonpath": 19.273898390258474,
+   "node_plus": 3.648987105745426,
+   "node_jsonpath": 5.728309533602921,
+   "java_jayway": 9.952499627653927,
+   "go_ojg": 3.0177933153404886,
+   "go_theory": 6.972838890954405,
+   "rust_serde_json_path": 2.4144807873968115
   },
   "filter_nested": {
    "cases": 3,
-   "blood_total_s": 0.11594079099813825,
-   "python_ng": 10.72638305204918,
-   "python_jsonpath": 20.575931005464376,
-   "node_plus": 3.374565022551462,
-   "node_jsonpath": 5.059261205606508,
-   "java_jayway": 7.778009133254813,
-   "go_ojg": 3.2686239575223883,
-   "go_theory": 6.559894267810686
+   "blood_total_s": 0.1122810010019748,
+   "python_ng": 10.987366261484144,
+   "python_jsonpath": 21.07656318360504,
+   "node_plus": 3.456671433049659,
+   "node_jsonpath": 5.182357893502316,
+   "java_jayway": 7.9672555713841575,
+   "go_ojg": 3.3481527200820316,
+   "go_theory": 6.719502800459554,
+   "rust_serde_json_path": 2.818621822597728
   },
   "path": {
    "cases": 9,
-   "blood_total_s": 0.2595069149938354,
-   "python_ng": 5.5566404908854325,
-   "python_jsonpath": 9.450452077525993,
-   "node_plus": 3.2451021671354865,
-   "node_jsonpath": 3.6214333029184886,
-   "java_jayway": 7.578245829489997,
-   "go_ojg": 2.995751807555134,
-   "go_theory": 7.561568522868183
+   "blood_total_s": 0.2498744979930052,
+   "python_ng": 5.740097716536412,
+   "python_jsonpath": 9.762466814152257,
+   "node_plus": 3.3522419832731667,
+   "node_jsonpath": 3.7409980125165396,
+   "java_jayway": 7.828448079835292,
+   "go_ojg": 3.0946591088740636,
+   "go_theory": 7.811220157709533,
+   "rust_serde_json_path": 2.638169699337592
   },
   "recursive": {
    "cases": 5,
-   "blood_total_s": 0.15771062299972982,
-   "python_ng": 44.55678056099406,
-   "python_jsonpath": 60.247790050696395,
-   "node_plus": 5.020200884901073,
-   "node_jsonpath": 8.248411460026453,
-   "java_jayway": 9.971641878555126,
-   "go_ojg": 3.619772073904063,
-   "go_theory": 8.193322610663968
+   "blood_total_s": 0.16255383400130086,
+   "python_ng": 43.26113852527579,
+   "python_jsonpath": 58.49587780824984,
+   "node_plus": 4.8742212334914745,
+   "node_jsonpath": 8.008560454613683,
+   "java_jayway": 9.681682006672126,
+   "go_ojg": 3.5145147191396373,
+   "go_theory": 7.955073503504053,
+   "rust_serde_json_path": 2.743264077155936
   },
   "recursive_filter": {
    "cases": 6,
-   "blood_total_s": 0.2381874170023366,
-   "python_ng": 77.32506258574463,
-   "python_jsonpath": 135.63831874378232,
-   "node_plus": 20.697225490776443,
-   "node_jsonpath": 13.424243817837684,
-   "java_jayway": 13.007624922902894,
-   "go_ojg": 16.33900306760528,
-   "go_theory": 8.23155415867342
+   "blood_total_s": 0.23883720899902983,
+   "python_ng": 77.04600191431699,
+   "python_jsonpath": 135.14880966310133,
+   "node_plus": 20.622530670636593,
+   "node_jsonpath": 13.375796673174086,
+   "java_jayway": 12.96068132630847,
+   "go_ojg": 16.28003676335629,
+   "go_theory": 8.201847063022964,
+   "rust_serde_json_path": 2.9235754190615095
   },
   "slice": {
    "cases": 1,
-   "blood_total_s": 0.029377208000369137,
-   "python_ng": 5.7869217523333605,
-   "python_jsonpath": 10.74332581213506,
-   "node_plus": 3.4796590097877402,
-   "node_jsonpath": 3.716790836584915,
-   "java_jayway": 7.023774178899938,
-   "go_ojg": 3.4895022358350842,
-   "go_theory": 8.360003544156598
+   "blood_total_s": 0.029618333999678725,
+   "python_ng": 5.739809808411298,
+   "python_jsonpath": 10.655863256935715,
+   "node_plus": 3.451330736630959,
+   "node_jsonpath": 3.6865320480687895,
+   "java_jayway": 6.966592888155142,
+   "go_ojg": 3.46109382793078,
+   "go_theory": 8.291943868388257,
+   "rust_serde_json_path": 2.869614053947996
   },
   "union": {
    "cases": 3,
-   "blood_total_s": 0.07882895799775724,
-   "python_ng": 5.423539520811532,
-   "python_jsonpath": 8.994771489400895,
-   "node_plus": 3.315123418109842,
-   "node_jsonpath": 3.744881941985735,
-   "java_jayway": 7.964691207410205,
-   "go_ojg": 2.8929948684933944,
-   "go_theory": 7.691982024013895
+   "blood_total_s": 0.0801505419985915,
+   "python_ng": 5.340746692146328,
+   "python_jsonpath": 8.857462159958933,
+   "node_plus": 3.2645165323101977,
+   "node_jsonpath": 3.6877145943883782,
+   "java_jayway": 7.843106527889386,
+   "go_ojg": 2.8488319694203095,
+   "go_theory": 7.574560375777303,
+   "rust_serde_json_path": 2.5285773907263454
   },
   "wildcard": {
    "cases": 6,
-   "blood_total_s": 0.1736211649949837,
-   "python_ng": 7.401982442955154,
-   "python_jsonpath": 11.03463462914768,
-   "node_plus": 3.588938763700413,
-   "node_jsonpath": 12.407222954544139,
-   "java_jayway": 8.451079858368528,
-   "go_ojg": 2.852224497156529,
-   "go_theory": 7.300838564232138
+   "blood_total_s": 0.1764784589940973,
+   "python_ng": 7.287466558925998,
+   "python_jsonpath": 10.863918074598397,
+   "node_plus": 3.5334143824391706,
+   "node_jsonpath": 12.215271120567728,
+   "java_jayway": 8.320333414636668,
+   "go_ojg": 2.808097803766117,
+   "go_theory": 7.187887474604396,
+   "rust_serde_json_path": 2.4002073195327323
   }
  },
- "blood_all_cases_total_s": 1.5455103679887543
+ "blood_all_cases_total_s": 1.5559005849900132
 }

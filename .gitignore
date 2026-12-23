@@ -25,3 +25,5 @@ bench/impls/lib/*.jar
 bench/impls/bin/
 bench/suite_results*.json.tmp
 bench/impls/go/gobench
+bench/impls/rust/target/
+bench/impls/bin/

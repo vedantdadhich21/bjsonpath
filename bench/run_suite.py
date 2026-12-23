@@ -23,6 +23,7 @@ RUNS = {
     "java_jayway": int(os.environ.get("JAVA_RUNS", "2")),
     "go_ojg": int(os.environ.get("GO_RUNS", "2")),
     "go_theory": int(os.environ.get("GO_RUNS", "2")),
+    "rust_serde_json_path": int(os.environ.get("RUST_RUNS", "2")),
 }
 ALL_ENGINES = list(RUNS)
 
@@ -48,6 +49,8 @@ def cmd_for(engine, selector, data_path):
         return [os.path.join(IMPL_DIR, "bin", "go_ojg"), selector, data_path]
     if engine == "go_theory":
         return [os.path.join(IMPL_DIR, "bin", "go_theory"), selector, data_path]
+    if engine == "rust_serde_json_path":
+        return [os.path.join(IMPL_DIR, "bin", "rust_serde_json_path"), selector, data_path]
     raise ValueError(engine)
 
 def run(cmd, capture, timeout):

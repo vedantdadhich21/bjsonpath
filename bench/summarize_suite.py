@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.environ.get("RESULTS", os.path.join(HERE, "suite_results.json"))
 OUT = os.environ.get("SUMMARY", os.path.join(HERE, "suite_summary.json"))
 ENGINES = ["blood", "python_ng", "python_jsonpath", "node_plus", "node_jsonpath",
-           "java_jayway", "go_ojg", "go_theory"]
+           "java_jayway", "go_ojg", "go_theory", "rust_serde_json_path"]
 
 
 def geo(vals):
