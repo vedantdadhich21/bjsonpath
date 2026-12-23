@@ -1,0 +1,14 @@
+[
+  {"id": "desc_filter_users", "selector": "$..[?(@.age > 30 && @.address.country == 'IN' && @.active == true)].name"},
+  {"id": "desc_filter_events_3pred", "selector": "$..[?(@.level == 'error' && @.payload.latency_ms > 500 && @.payload.region == 'eu-central')].payload.service"},
+  {"id": "desc_filter_events", "selector": "$..[?(@.level == 'error' && @.payload.latency_ms > 500)].payload.service"},
+  {"id": "desc_filter_books", "selector": "$..[?(@.price < 15 && @.category == 'technical')].title"},
+  {"id": "desc_filter_orders", "selector": "$..[?(@.qty >= 4 && @.total > 700)].sku"},
+  {"id": "desc_filter_price", "selector": "$..[?(@.price < 10)].title"},
+  {"id": "descendant_author", "selector": "$..author"},
+  {"id": "descendant_book_titles", "selector": "$..book[*].title"},
+  {"id": "filter_active_email", "selector": "$.users[?(@.active == true)].email"},
+  {"id": "filter_price", "selector": "$.store.book[?(@.price < 10)].title"},
+  {"id": "filter_and_city", "selector": "$.users[?(@.age >= 30 && @.city == 'Berlin')].name"},
+  {"id": "slice", "selector": "$.users[0:100000:7].id"}
+]

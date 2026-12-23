@@ -1,0 +1,20 @@
+.blood/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.o
+*.obj
+/bjsonpath
+
+# benchmark artifacts (regenerate with bench/gen_data.py and bench/run_bench.py)
+bench/data.json
+bench/syn_*.json
+bench/small.json
+bench/tiny.json
+bench/.venv/
+bench/node_modules/
+bench/__pycache__/
+cts/__pycache__/
+__pycache__/
